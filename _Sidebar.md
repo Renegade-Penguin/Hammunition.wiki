@@ -139,6 +139,7 @@
     - [udev inventory](Reference-Udev-Inventory)
     - [USB ambiguity](Reference-Usb-Ambiguity)
     - [LoRa inventory](Reference-Lora-Inventory)
+    - [Mesh and Reticulum inventory](Reference-Mesh-Inventory)
     - [brltty](Reference-Brltty-Inventory)
     - [Kernel AX.25](Reference-Kernel-Ax25)
     - [Time daemons](Reference-Time-Daemons)
