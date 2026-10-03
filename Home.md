@@ -19,7 +19,25 @@ digital-modes station **without asking anyone a question or reading a forum
 thread**. A step that needs knowledge these pages do not give is a bug in
 them, and worth [an issue](https://github.com/ChiefGyk3D/Hammunition/issues).
 
+## Start here, in this order
+
+New to Hammunition? Read these four, in order. Each is written so you can
+finish it without asking anyone a question.
+
+1. **[Installation](Getting-Started-Installation).** A numbered walkthrough
+   from a fresh machine: the engine, the health check, your callsign and grid,
+   the dry run and how to read it, the real install, and how to undo it. Every
+   command is written out with the output it prints.
+2. **[Profiles](Profiles).** All nineteen bundles of software, what
+   each installs and leaves out, and a "which profile do I want" table by goal.
+3. **[Guides](Guides).** One task each, start to finish: rig control,
+   radio audio, FT8, Winlink, APRS, SDR, satellites, offline maps.
+4. **[Troubleshooting](Troubleshooting).** By symptom, when something
+   does not do what a page said it would.
+
 ## Five minutes to a plan
+
+The short form of step 1, for someone who has done this before:
 
 ```sh
 git clone https://github.com/ChiefGyk3D/Hammunition.git
@@ -30,7 +48,7 @@ hammunition install station --dry-run
 
 The last line changes nothing. It prints every package, every file and
 every system change the install *would* make. Read it, then run it again
-without `--dry-run`. [Getting started](Getting-Started) walks the
+without `--dry-run`. [Installation](Getting-Started-Installation) walks the
 whole path, and [How much disk you need](Getting-Started-Disk-Space) says
 what to have free first: about 5 GB for one or two profiles, about 55 GB for
 the whole catalog.
@@ -94,16 +112,18 @@ reference](Packages) says where to get real help with it.
 
 ## Where things are
 
-- **[Getting started](Getting-Started)** — install the engine, size
-  your disk, the first profile, the first decode.
-- **[Guides](Guides)** — one task each, start to finish.
+- **[Installation](Getting-Started-Installation)** — the whole path from a
+  fresh machine, with every command and what it prints.
 - **[Profiles](Profiles)** — the bundles, what each installs and
-  what it leaves for you to set up.
+  what it leaves for you to set up, and which one you want.
+- **[Guides](Guides)** — one task each, start to finish.
+- **[Troubleshooting](Troubleshooting)** — by symptom.
+- **[Getting started](Getting-Started)** — the short pages: size
+  your disk, the first profile, the first decode.
 - **[Packages](Packages)** — every program, what it does, what it
   needs, its known problems.
 - **[Hardware](Hardware)** — radios, SDRs, GPS and the rest: what
   Linux needs to talk to each.
-- **[Troubleshooting](Troubleshooting)** — by symptom.
 - **[What works on which desktop](Desktops)** — the tray and the menus on
   Plasma, Xfce, LXQt, GNOME and the rest.
 - **[Reference](Reference-Cli)** — the command line and the measurements
