@@ -160,5 +160,6 @@
   - [Adding a manifest](Contributing-Manifests)
   - [Sending hardware identifiers](Contributing-Hardware)
   - [Testing in VMs](Contributing-Vm-Testing)
+  - [Continuous integration](Contributing-Ci)
   - [Releasing](Contributing-Releasing)
   - [The docs sweep](Contributing-Docs-Sweep)
