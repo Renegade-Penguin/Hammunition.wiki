@@ -1,1 +1,1 @@
-Generated from `docs/` at commit [`c76028f49cc5`](https://github.com/ChiefGyk3D/Hammunition/commit/c76028f49cc564c58d24a4de969678413931143d). Canonical site: <https://chiefgyk3d.github.io/Hammunition/>. Edit `docs/` by pull request, not this wiki.
+Generated from `docs/` at commit [`c6fe217a25e3`](https://github.com/ChiefGyk3D/Hammunition/commit/c6fe217a25e393e0e045aed1826997f27eb5a01b). Canonical site: <https://chiefgyk3d.github.io/Hammunition/>. Edit `docs/` by pull request, not this wiki.
