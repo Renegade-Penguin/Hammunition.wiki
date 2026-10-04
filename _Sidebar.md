@@ -60,6 +60,8 @@
   - [Your first profile](Getting-Started-First-Profile)
   - [First contact](Getting-Started-First-Contact)
   - [The console](Getting-Started-Console)
+  - [The console, reference](Console)
+  - [What the console reads](Console-Contract)
   - [What works on which desktop](Desktops)
 - [Packages](Packages)
 - [Hardware](Hardware)

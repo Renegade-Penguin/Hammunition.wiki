@@ -657,7 +657,7 @@ The machine the station runs on.
 | [code](Packages-Code) | Microsoft's Visual Studio Code build — optional alternative to the VSCodium your distro ships | [code.visualstudio.com](https://code.visualstudio.com/) |
 | [codium](Packages-Codium) | VSCodium — Microsoft's VS Code source, built without their telemetry or branding | [vscodium.com](https://vscodium.com/) |
 | [git](Packages-Git) | Distributed version control — the tool this project is distributed with | [git-scm.com](https://git-scm.com/) |
-| [hammunition-console](Packages-Hammunition-Console) | A terminal front end for the engine -- install, station, logs and updates in one full-screen program | [github.com/ChiefGyk3D/hammunition-console](https://github.com/ChiefGyk3D/hammunition-console) |
+| [hammunition-console](Packages-Hammunition-Console) *(retired)* | A terminal front end for the engine -- install, station, logs and updates in one full-screen program | [github.com/ChiefGyk3D/hammunition-console](https://github.com/ChiefGyk3D/hammunition-console) |
 | [pipx](Packages-Pipx) | Installs Python applications in their own environments, on the PATH | [github.com/pypa/pipx](https://github.com/pypa/pipx) |
 | [screen](Packages-Screen) | Terminal multiplexer, and the serial console of last resort | [gnu.org/software/screen](https://www.gnu.org/software/screen/) |
 | [tmux](Packages-Tmux) | Terminal multiplexer for sessions that outlive the connection | [github.com/tmux/tmux](https://github.com/tmux/tmux) |

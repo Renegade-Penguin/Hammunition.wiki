@@ -751,7 +751,7 @@ The machine the station runs on rather than the radio: editors, multiplexers, ve
 - [geary](Packages-Geary) — The minimal, conversation-view mail client
 - [git](Packages-Git) — Distributed version control — the tool this project is distributed with
 - [gpa](Packages-Gpa) — GNU Privacy Assistant — a GTK front end to GnuPG for signed and encrypted traffic
-- [hammunition-console](Packages-Hammunition-Console) — A terminal front end for the engine -- install, station, logs and updates in one full-screen program
+- [hammunition-console](Packages-Hammunition-Console) *(retired)* — A terminal front end for the engine -- install, station, logs and updates in one full-screen program
 - [pciutils](Packages-Pciutils) — lspci — for the SDRs and capture cards that are not on USB
 - [picocom](Packages-Picocom) — The minimal terminal-native serial console
 - [pipx](Packages-Pipx) — Installs Python applications in their own environments, on the PATH
