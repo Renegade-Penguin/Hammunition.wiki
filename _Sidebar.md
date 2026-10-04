@@ -1,4 +1,6 @@
 - [Home](Home)
+  - [The Hammunition suite](Suite)
+  - [Applications by activity](Applications)
   - [The projects we install](Projects)
   - [Credits](Credits)
 - [Software by activity](Software-by-activity)
@@ -42,6 +44,7 @@
     - [Satellites](Guides-Satellite)
     - [Propagation](Guides-Propagation)
   - **In the field**
+    - [EMCOMM preparation and field use](Guides-Emcomm-Field)
     - [Offline navigation](Guides-Offline-Navigation)
     - [Offline reference](Guides-Offline-Reference)
     - [A LAN mirror for map and reference data](Guides-Lan-Mirror)
@@ -53,6 +56,7 @@
 - [Getting started](Getting-Started)
   - [Installing the engine, short form](Getting-Started-Install)
   - [How much disk you need](Getting-Started-Disk-Space)
+  - [Before a deployment, what to download](Getting-Started-Before-Deployment)
   - [Your first profile](Getting-Started-First-Profile)
   - [First contact](Getting-Started-First-Contact)
   - [The console](Getting-Started-Console)
