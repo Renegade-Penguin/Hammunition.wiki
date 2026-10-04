@@ -31,6 +31,7 @@ One page per catalogued device: what it is, how it identifies itself on USB, wha
 | [plutosdr](Hardware-Plutosdr) | untested | — | ADALM-Pluto — inexpensive full-duplex learning and development SDR |
 | [portapack-h4m](Hardware-Portapack-H4m) | planned | — | PortaPack H4M — add-on board giving a HackRF a screen, controls and standalone operation |
 | [proxmark3](Hardware-Proxmark3) | supported | ✅ | Proxmark3 v3 and v5 — RFID and NFC research tool (RDV4 not covered) |
+| [rnode](Hardware-Rnode) | untested | — | RNode, Reticulum's LoRa transceiver firmware, on the LilyGO, Heltec and RAK boards it supports |
 | [rtl-sdr](Hardware-Rtl-Sdr) | supported | — | RTL2832U DVB-T dongle repurposed as a wideband receive-only SDR |
 | [sdrplay-rsp](Hardware-Sdrplay-Rsp) | untested | — | SDRplay RSP series — receive-only SDR needing a closed-source vendor API |
 | [sunplus-integrated-webcam-fhd](Hardware-Sunplus-Integrated-Webcam-Fhd) | untested | — | Sunplus Integrated_Webcam_FHD — the field laptop's built-in FHD webcam, a UVC camera on USB |

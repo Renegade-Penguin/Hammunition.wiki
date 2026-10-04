@@ -12,6 +12,7 @@ A device class rather than a single device: conference badges, SAOs and the deve
 - [clip-boy](Hardware-Clip-Boy)
 - [meshtastic](Hardware-Meshtastic)
 - [minino](Hardware-Minino)
+- [rnode](Hardware-Rnode)
 
 ## Shared setup
 

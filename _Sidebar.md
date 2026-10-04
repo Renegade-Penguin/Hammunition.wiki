@@ -14,6 +14,7 @@
   - [antenna](Profiles-Antenna)
   - [sdr](Profiles-Sdr)
   - [listening](Profiles-Listening)
+  - [mesh](Profiles-Mesh)
   - [navigation](Profiles-Navigation)
   - [reference](Profiles-Reference)
   - [phone-maps](Profiles-Phone-Maps)
@@ -35,6 +36,7 @@
     - [FT8 and the digital modes](Guides-Digital-Modes)
     - [Packet and Winlink](Guides-Packet-Winlink)
     - [APRS](Guides-Aprs)
+    - [Mesh and Reticulum](Guides-Mesh-And-Reticulum)
   - **Receiving**
     - [SDR first steps](Guides-Sdr)
     - [Satellites](Guides-Satellite)
@@ -79,6 +81,7 @@
     - [DMR radios](Hardware-Dmr-Radio-Class)
     - [GPS receivers](Hardware-Gps-Receiver-Class)
     - [Meshtastic nodes](Hardware-Meshtastic)
+    - [RNode, Reticulum's LoRa radio](Hardware-Rnode)
     - [ClockworkPi uConsole](Hardware-Uconsole)
   - **Security and research hardware**
     - [Proxmark3](Hardware-Proxmark3)
