@@ -4,7 +4,7 @@
 
 Every piece of software in the catalog, one page each. Generated from `catalog/packages/` by `scripts/gen_package_reference.py` — it cannot drift from what the engine would actually install, because it is the same data.
 
-**325 packages** across **56 categories**. Categories are flat tags (**D-003**): they overlap freely and never nest, so most packages appear under more than one.
+**326 packages** across **56 categories**. Categories are flat tags (**D-003**): they overlap freely and never nest, so most packages appear under more than one.
 
 ## By category
 
@@ -327,7 +327,7 @@ Koch trainers, callsign drills, text-to-Morse converters and practice generators
 - [wordsworth](Packages-Wordsworth) — Generate Morse practice text the Wordsworth way — words, not characters
 - [xcwcp](Packages-Xcwcp) — Qt Morse tutor that both sends practice and reads your keying
 
-### `navigation-maps` — 36
+### `navigation-maps` — 37
 
 Offline maps, turn-by-turn navigation and the position on a moving map, with no network needed.
 
@@ -360,6 +360,7 @@ Offline maps, turn-by-turn navigation and the position on a moving map, with no 
 - [osm-regions](Packages-Osm-Regions) — OpenStreetMap region extracts from Geofabrik, the regions you choose, verified
 - [osm-routino](Packages-Osm-Routino) — One Routino routing database over all your regions, for routes on foot
 - [qmapshack](Packages-Qmapshack) — Offline topographic maps, trails, GPX tracks, elevation profiles and routing on foot
+- [repeaterbook-client](Packages-Repeaterbook-Client) — The unofficial repeaterbook Python client, App
 - [routino](Packages-Routino) — Offline routing over OpenStreetMap data, on foot, by bike or by car
 - [socat](Packages-Socat) — A relay between two data channels, sockets, files or programs
 - [usfs-fstopo](Packages-Usfs-Fstopo) — Forest Service FSTopo 7.5-minute sheets for your US map regions, with trail numbers
@@ -976,6 +977,7 @@ The machine the station runs on rather than the radio: editors, multiplexers, ve
 | [rayhunter](Packages-Rayhunter) | EFF's IMSI-catcher detector — the installer for a supported hotspot, and the offline capture analyser | binary |
 | [readsb](Packages-Readsb) | Efficient Mode S and ADS-B decoder — the maintained dump1090 successor | apt |
 | [remotetrx](Packages-Remotetrx) | Puts an SvxLink receiver or transceiver at the end of a network link | apt |
+| [repeaterbook-client](Packages-Repeaterbook-Client) | The unofficial repeaterbook Python client, App | venv |
 | [rig-service](Packages-Rig-Service) | One shared rigctld for the station's rig, as a systemd user service | apt |
 | [rns](Packages-Rns) | Reticulum, encrypted networking over any medium, with its shared instance and the RNode flasher | venv |
 | [routino](Packages-Routino) | Offline routing over OpenStreetMap data, on foot, by bike or by car | apt |

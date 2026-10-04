@@ -127,6 +127,7 @@ Offline maps, turn-by-turn navigation and the position on a moving map, with no 
 - [osm-regions](Packages-Osm-Regions) — OpenStreetMap region extracts from Geofabrik, the regions you choose, verified
 - [osm-routino](Packages-Osm-Routino) — One Routino routing database over all your regions, for routes on foot
 - [qmapshack](Packages-Qmapshack) — Offline topographic maps, trails, GPX tracks, elevation profiles and routing on foot
+- [repeaterbook-client](Packages-Repeaterbook-Client) — The unofficial repeaterbook Python client, App
 - [routino](Packages-Routino) — Offline routing over OpenStreetMap data, on foot, by bike or by car
 - [socat](Packages-Socat) *(retired)* — A relay between two data channels, sockets, files or programs
 - [usfs-fstopo](Packages-Usfs-Fstopo) — Forest Service FSTopo 7.5-minute sheets for your US map regions, with trail numbers
