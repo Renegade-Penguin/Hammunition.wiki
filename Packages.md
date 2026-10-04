@@ -4,7 +4,7 @@
 
 Every piece of software in the catalog, one page each. Generated from `catalog/packages/` by `scripts/gen_package_reference.py` — it cannot drift from what the engine would actually install, because it is the same data.
 
-**324 packages** across **56 categories**. Categories are flat tags (**D-003**): they overlap freely and never nest, so most packages appear under more than one.
+**325 packages** across **56 categories**. Categories are flat tags (**D-003**): they overlap freely and never nest, so most packages appear under more than one.
 
 ## By category
 
@@ -705,7 +705,7 @@ Radio email when the internet is down: pat, ARDOP, gateways.
 - [mercury](Packages-Mercury) — Open HF data modem that speaks VARA's TCP interface, so pat uses it unchanged
 - [pat](Packages-Pat) — Winlink client — radio email that works when the internet does not
 
-### `workstation` — 21
+### `workstation` — 22
 
 The machine the station runs on rather than the radio: editors, multiplexers, version control.
 
@@ -720,6 +720,7 @@ The machine the station runs on rather than the radio: editors, multiplexers, ve
 - [geary](Packages-Geary) — The minimal, conversation-view mail client
 - [git](Packages-Git) — Distributed version control — the tool this project is distributed with
 - [gpa](Packages-Gpa) — GNU Privacy Assistant — a GTK front end to GnuPG for signed and encrypted traffic
+- [hammunition-console](Packages-Hammunition-Console) — A terminal front end for the engine -- install, station, logs and updates in one full-screen program
 - [pciutils](Packages-Pciutils) — lspci — for the SDRs and capture cards that are not on USB
 - [picocom](Packages-Picocom) — The minimal terminal-native serial console
 - [pipx](Packages-Pipx) — Installs Python applications in their own environments, on the PATH
@@ -860,6 +861,7 @@ The machine the station runs on rather than the radio: editors, multiplexers, ve
 | [hacktv](Packages-Hacktv) | Generates and transmits analogue television — a HackRF as a TV station | apt |
 | [hamclock-next](Packages-Hamclock-Next) | Maintained SDL2 rewrite of HamClock — grey line, propagation, DX cluster | source |
 | [hamexam](Packages-Hamexam) | Practice tests for the United States amateur radio licence exams | apt |
+| [hammunition-console](Packages-Hammunition-Console) | A terminal front end for the engine -- install, station, logs and updates in one full-screen program | binary |
 | [hammunition-hill](Packages-Hammunition-Hill) | Local-first ham radio dashboard — the Hammunition family's own | binary |
 | [hammunition-tray](Packages-Hammunition-Tray) | KDE Plasma tray switches for parking and waking radio devices — the Hammunition family's own | binary |
 | [hammunition-tray-qt](Packages-Hammunition-Tray-Qt) | Tray switches for parking and waking radio devices on Xfce, LXQt, LXDE, MATE and Cinnamon — the Hammunition family's own | binary |

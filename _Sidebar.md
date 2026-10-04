@@ -55,6 +55,7 @@
   - [How much disk you need](Getting-Started-Disk-Space)
   - [Your first profile](Getting-Started-First-Profile)
   - [First contact](Getting-Started-First-Contact)
+  - [The console](Getting-Started-Console)
   - [What works on which desktop](Desktops)
 - [Packages](Packages)
 - [Hardware](Hardware)
