@@ -175,3 +175,4 @@
   - [Continuous integration](Contributing-Ci)
   - [Releasing](Contributing-Releasing)
   - [The docs sweep](Contributing-Docs-Sweep)
+  - [Branding](Contributing-Branding)
