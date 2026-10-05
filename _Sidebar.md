@@ -45,6 +45,7 @@
     - [Propagation](Guides-Propagation)
   - **In the field**
     - [EMCOMM preparation and field use](Guides-Emcomm-Field)
+    - [Load every area ahead, activate where you are](Guides-Area-Of-Operations)
     - [Offline navigation](Guides-Offline-Navigation)
     - [Offline reference](Guides-Offline-Reference)
     - [A LAN mirror for map and reference data](Guides-Lan-Mirror)

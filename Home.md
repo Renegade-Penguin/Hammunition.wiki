@@ -39,7 +39,9 @@ Also: **[The Hammunition suite](Suite)** (the engine, Tray, Hill, Bunker,
 Console and GPS Tether, and how they fit), **[Applications by
 activity](Applications)**, **[EMCOMM preparation and field
 use](Guides-Emcomm-Field)** and **[what to download before a
-deployment](Getting-Started-Before-Deployment)**.
+deployment](Getting-Started-Before-Deployment)**, and **[load every area
+ahead, activate where you
+are](Guides-Area-Of-Operations)**.
 
 ## Five minutes to a plan
 
