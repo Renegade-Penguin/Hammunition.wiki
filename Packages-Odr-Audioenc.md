@@ -39,4 +39,4 @@ DAB+ bit rates below about 48 kbit/s are where the codec's limits become obvious
 
 The Open Digital Radio project. Debian declares opendigitalradio.org as the Homepage and that host answered nothing on http or https when checked on 2026-08-28 -- the same finding as the `dablin` manifest -- so the repository is cited. It is live: head of the default branch is 20d3b59de3aa, 2024-12-03, read from the branch rather than from GitHub's `updated_at` (D-032).
 
-*Source: [`catalog/packages/odr-audioenc.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/odr-audioenc.yaml)*
+*Source: [`catalog/packages/odr-audioenc.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/odr-audioenc.yaml)*

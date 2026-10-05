@@ -34,4 +34,4 @@ Debian splits the fix display and the raw monitor out into `gpsd-tools`, so `cgp
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/gpsd-clients.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gpsd-clients.yaml)*
+*Source: [`catalog/packages/gpsd-clients.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gpsd-clients.yaml)*

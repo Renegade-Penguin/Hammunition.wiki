@@ -40,4 +40,4 @@ A PyQt6 application installed into a per-user virtualenv: it appears on the PATH
 
 Mike Bridak K6GTE, via GitHub issues -- responsive, and the README's troubleshooting section is genuinely good.
 
-*Source: [`catalog/packages/not1mm.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/not1mm.yaml)*
+*Source: [`catalog/packages/not1mm.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/not1mm.yaml)*

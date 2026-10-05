@@ -36,4 +36,4 @@ It is the at-a-glance answer to "which band should I be on right now", and the m
 - strategy: rebuild
 - Upstream releases monthly, on the first Tuesday (its CHANGELOG says so; the changelog itself is frozen and release notes live on GitHub). A rebuild keeps the operator's .env.
 
-*Source: [`catalog/packages/openhamclock.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/openhamclock.yaml)*
+*Source: [`catalog/packages/openhamclock.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/openhamclock.yaml)*

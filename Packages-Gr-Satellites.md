@@ -38,4 +38,4 @@ Satellites die, and a decoder for a spacecraft that has re-entered will never pr
 
 Daniel Estevez, EA4GPZ. GitHub issues, and the documentation is genuinely good on the theory as well as the software.
 
-*Source: [`catalog/packages/gr-satellites.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gr-satellites.yaml)*
+*Source: [`catalog/packages/gr-satellites.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gr-satellites.yaml)*

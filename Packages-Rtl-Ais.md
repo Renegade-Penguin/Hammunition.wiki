@@ -38,4 +38,4 @@ Frequency error in a cheap dongle matters here: the two channels are 50 kHz apar
 
 Daniel Giardini. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/rtl-ais.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/rtl-ais.yaml)*
+*Source: [`catalog/packages/rtl-ais.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/rtl-ais.yaml)*

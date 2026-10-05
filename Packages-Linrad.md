@@ -45,4 +45,4 @@ The interface predates every modern UI convention; read SM5BSZ's site before jud
 
 Leif Asbrink SM5BSZ's site and the linrad mailing list — documentation is extensive, in its own idiom.
 
-*Source: [`catalog/packages/linrad.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/linrad.yaml)*
+*Source: [`catalog/packages/linrad.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/linrad.yaml)*

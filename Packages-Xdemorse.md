@@ -37,4 +37,4 @@ Hand-sent Morse with irregular weighting defeats it, as it defeats every automat
 
 Neoklis Kyriazis, 5B4AZ. The project page carries the source and a change log; there is no issue tracker.
 
-*Source: [`catalog/packages/xdemorse.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/xdemorse.yaml)*
+*Source: [`catalog/packages/xdemorse.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/xdemorse.yaml)*

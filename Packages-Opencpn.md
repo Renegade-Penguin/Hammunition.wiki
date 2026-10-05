@@ -37,4 +37,4 @@ Unmeasured here: OpenCPN has not been opened on any target, so its OpenGL displa
 
 The OpenCPN project. The user manual and the community forum are linked from opencpn.org; bugs go to GitHub issues at https://github.com/OpenCPN/OpenCPN.
 
-*Source: [`catalog/packages/opencpn.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/opencpn.yaml)*
+*Source: [`catalog/packages/opencpn.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/opencpn.yaml)*

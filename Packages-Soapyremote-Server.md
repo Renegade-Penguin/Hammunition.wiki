@@ -37,4 +37,4 @@ Bandwidth is the whole story: a rate that works on the local machine may simply 
 
 The Pothosware project.
 
-*Source: [`catalog/packages/soapyremote-server.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapyremote-server.yaml)*
+*Source: [`catalog/packages/soapyremote-server.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapyremote-server.yaml)*

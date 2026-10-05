@@ -37,4 +37,4 @@ Library, firmware and FPGA bitstream versions must be compatible, and a mismatch
 
 Nuand. Forum and GitHub linked from the site.
 
-*Source: [`catalog/packages/bladerf.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/bladerf.yaml)*
+*Source: [`catalog/packages/bladerf.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/bladerf.yaml)*

@@ -47,4 +47,4 @@ What was measured: built on Debian 13 and Kali; both programs print their help (
 
 FlightAware's repository: issues at the URL above, and the README, which lists the options. The PiAware forum at flightaware.com covers it as part of their receiver software. Licence: BSD-2-Clause.
 
-*Source: [`catalog/packages/dump978-fa.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dump978-fa.yaml)*
+*Source: [`catalog/packages/dump978-fa.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dump978-fa.yaml)*

@@ -38,4 +38,4 @@ Built from the same `soapyosmo` source as the OsmoSDR module until Debian disabl
 
 The Pothosware project.
 
-*Source: [`catalog/packages/soapysdr-module-rfspace.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-module-rfspace.yaml)*
+*Source: [`catalog/packages/soapysdr-module-rfspace.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-module-rfspace.yaml)*

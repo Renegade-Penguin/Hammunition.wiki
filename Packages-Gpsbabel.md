@@ -38,4 +38,4 @@ The filter and format options are numerous and interact; a conversion that silen
 
 The GPSBabel project. Documentation on the site is thorough and format specific, which is where the answer to "why did my field disappear" usually is.
 
-*Source: [`catalog/packages/gpsbabel.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gpsbabel.yaml)*
+*Source: [`catalog/packages/gpsbabel.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gpsbabel.yaml)*

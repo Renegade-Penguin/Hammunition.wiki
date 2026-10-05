@@ -61,4 +61,4 @@ Kismet's web interface listens on every interface by default, not only on this m
 
 Documentation at https://www.kismetwireless.net/docs/; issues at https://github.com/kismetwireless/kismet/issues. GPL-2.0 (the repository's LICENSE: "released under the GPL2 license" unless a file says otherwise). Liveness per D-032: default branch `master`, head cfe427074b7f committed 2026-09-17; latest release tag kismet-2025-09-R1, committed 2025-09-04.
 
-*Source: [`catalog/packages/kismet.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/kismet.yaml)*
+*Source: [`catalog/packages/kismet.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/kismet.yaml)*

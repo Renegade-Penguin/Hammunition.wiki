@@ -37,4 +37,4 @@ Parallel ports have effectively disappeared from modern hardware, which is the p
 
 Thomas Sailer, HB9JNX, originally. Debian declares no Homepage and there is no live project page to cite, so the tracker is the honest pointer.
 
-*Source: [`catalog/packages/baycomepp.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/baycomepp.yaml)*
+*Source: [`catalog/packages/baycomepp.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/baycomepp.yaml)*

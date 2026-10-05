@@ -38,4 +38,4 @@ GTK 2, like CQRLOG -- functional, unthemed on a modern desktop, small on HiDPI. 
 
 Savannah project page and mailing list at the URL above.
 
-*Source: [`catalog/packages/xlog.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/xlog.yaml)*
+*Source: [`catalog/packages/xlog.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/xlog.yaml)*

@@ -49,4 +49,4 @@ ARDOP is not VARA and does not interoperate with it -- a gateway offering only V
 
 Peter LaRue and contributors. MIT licensed -- verified by reading the LICENSE file at tag 1.0.4.1.3 on 2026-08-28, which names Rick Muething, John Wiseman and Peter LaRue and excludes the bundled libraries under lib/, each of which carries its own. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/ardopcf.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ardopcf.yaml)*
+*Source: [`catalog/packages/ardopcf.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ardopcf.yaml)*

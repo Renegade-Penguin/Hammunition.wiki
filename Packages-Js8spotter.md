@@ -46,4 +46,4 @@ Runs in place from the installed tree via the generated `js8spotter` launcher; i
 
 Joe KF7MIX, via the js8spotter groups.io list linked from his site.
 
-*Source: [`catalog/packages/js8spotter.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/js8spotter.yaml)*
+*Source: [`catalog/packages/js8spotter.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/js8spotter.yaml)*

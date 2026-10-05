@@ -33,4 +33,4 @@ Versions diverge across targets (1.2 on Debian and Parrot, 1.4 on Ubuntu 26.04, 
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/gtk-meshtastic-client.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gtk-meshtastic-client.yaml)*
+*Source: [`catalog/packages/gtk-meshtastic-client.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gtk-meshtastic-client.yaml)*

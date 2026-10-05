@@ -37,4 +37,4 @@ Only useful if you run a gateway; on an ordinary station it will run and do noth
 
 Marius Petrescu, YO2LOJ. The project page above.
 
-*Source: [`catalog/packages/ampr-ripd.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ampr-ripd.yaml)*
+*Source: [`catalog/packages/ampr-ripd.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ampr-ripd.yaml)*

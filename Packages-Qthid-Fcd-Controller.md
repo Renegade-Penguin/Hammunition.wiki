@@ -37,4 +37,4 @@ Pro and Pro+ have different frequency coverage and different gain controls, and 
 
 Alexandru Csete, OZ9AEC -- also the author of gqrx.
 
-*Source: [`catalog/packages/qthid-fcd-controller.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qthid-fcd-controller.yaml)*
+*Source: [`catalog/packages/qthid-fcd-controller.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qthid-fcd-controller.yaml)*

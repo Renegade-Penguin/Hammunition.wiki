@@ -37,4 +37,4 @@ The console-beeper output needs privileges most desktops no longer grant and is 
 
 The unixcw project on SourceForge. Debian packages cw, cwcp and xcwcp from this one source, so a bug in the timing engine affects all three.
 
-*Source: [`catalog/packages/cw.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/cw.yaml)*
+*Source: [`catalog/packages/cw.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/cw.yaml)*

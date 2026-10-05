@@ -39,4 +39,4 @@ Needs the kernel AX.25 stack, which Linux 7.1 removed (merge 64edfa65, 2026-04-2
 
 The linux-ax25 project wiki.
 
-*Source: [`catalog/packages/ax25-apps.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ax25-apps.yaml)*
+*Source: [`catalog/packages/ax25-apps.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ax25-apps.yaml)*

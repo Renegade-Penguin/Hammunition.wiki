@@ -38,4 +38,4 @@ It is a thin wrapper and does not expose every ebook2cw option. For anything bey
 
 Fabian Kurz, DJ1YFK — same project as ebook2cw.
 
-*Source: [`catalog/packages/ebook2cwgui.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ebook2cwgui.yaml)*
+*Source: [`catalog/packages/ebook2cwgui.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ebook2cwgui.yaml)*

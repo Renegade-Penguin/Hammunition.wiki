@@ -46,4 +46,4 @@ This displaces the distribution's own `systemd-timesyncd`, `ntpsec` (**D-022**: 
 
 The chrony-users mailing list (chrony-project.org lists it); for the Debian package, the Debian bug tracker. gpsd's side is the gpsd-users list.
 
-*Source: [`catalog/packages/chrony.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/chrony.yaml)*
+*Source: [`catalog/packages/chrony.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/chrony.yaml)*

@@ -39,4 +39,4 @@ Measured by the spike on one region, Delaware (22 MB download), on 2026-09-29, w
 
 tilemaker's GitHub issues (https://github.com/systemed/tilemaker/issues) for the conversion; problems in the map data are fixed in OpenStreetMap (https://www.openstreetmap.org/fixthemap).
 
-*Source: [`catalog/packages/osm-pmtiles.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/osm-pmtiles.yaml)*
+*Source: [`catalog/packages/osm-pmtiles.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/osm-pmtiles.yaml)*

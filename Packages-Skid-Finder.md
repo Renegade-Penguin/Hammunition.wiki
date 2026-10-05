@@ -46,4 +46,4 @@ Alpha: the detector thresholds were measured on a hacker-conference floor and ag
 
 GitHub issues on the project; the README lists what to attach.
 
-*Source: [`catalog/packages/skid-finder.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/skid-finder.yaml)*
+*Source: [`catalog/packages/skid-finder.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/skid-finder.yaml)*

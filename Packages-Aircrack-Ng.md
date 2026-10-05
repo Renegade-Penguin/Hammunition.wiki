@@ -33,4 +33,4 @@ NetworkManager and wpa_supplicant fight over an interface put into monitor mode;
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/aircrack-ng.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/aircrack-ng.yaml)*
+*Source: [`catalog/packages/aircrack-ng.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/aircrack-ng.yaml)*

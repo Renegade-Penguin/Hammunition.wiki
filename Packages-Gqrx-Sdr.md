@@ -33,4 +33,4 @@ Built on GNU Radio, so it inherits GNU Radio's version sensitivity. The apt inst
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/gqrx-sdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gqrx-sdr.yaml)*
+*Source: [`catalog/packages/gqrx-sdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gqrx-sdr.yaml)*

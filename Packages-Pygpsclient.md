@@ -40,4 +40,4 @@ A receiver on a serial or USB port, and membership of the `dialout` group to ope
 
 GitHub issues and discussions on semuconsulting/PyGPSClient (Steve Smith, semuadmin); the project also keeps a user guide in its README.
 
-*Source: [`catalog/packages/pygpsclient.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/pygpsclient.yaml)*
+*Source: [`catalog/packages/pygpsclient.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/pygpsclient.yaml)*

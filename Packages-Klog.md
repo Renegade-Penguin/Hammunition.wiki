@@ -37,4 +37,4 @@ The targets disagree sharply on version -- 2.4.1 on Debian 13 and Parrot, 2.4.2 
 
 Jaime Robles, EA4K. GitHub issues at the URL above, which is also the Homepage Debian's package declares -- klog.xyz refused an automated request when this was checked on 2026-08-28, so the repository is cited instead.
 
-*Source: [`catalog/packages/klog.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/klog.yaml)*
+*Source: [`catalog/packages/klog.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/klog.yaml)*

@@ -40,4 +40,4 @@ No aircraft database: type, operator and registration are blank unless readsb su
 
 tar1090's GitHub issues (https://github.com/wiedehopf/tar1090/issues) for the page itself, though they will not support what this server changed (the layers, the settings, no database). Problems with decoding are readsb's (https://github.com/wiedehopf/readsb/issues).
 
-*Source: [`catalog/packages/tar1090.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/tar1090.yaml)*
+*Source: [`catalog/packages/tar1090.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/tar1090.yaml)*

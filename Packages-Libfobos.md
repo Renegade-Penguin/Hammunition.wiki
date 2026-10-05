@@ -53,4 +53,4 @@ Files its install rule leaves under the prefix, checked after the run and never 
 
 Issues on the repository above and rigexpert.com, who make the hardware. Licence: LGPL-2.1.
 
-*Source: [`catalog/packages/libfobos.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/libfobos.yaml)*
+*Source: [`catalog/packages/libfobos.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/libfobos.yaml)*

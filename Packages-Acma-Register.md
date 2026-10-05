@@ -38,4 +38,4 @@ Unverified: the ACMA publishes no checksum and rebuilds the file daily, so Hammu
 
 The ACMA (info@acma.gov.au, as the register's own documentation gives it) for a wrong or missing licence record; the licensee for anything about the repeater itself. Hammunition only converts the file.
 
-*Source: [`catalog/packages/acma-register.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/acma-register.yaml)*
+*Source: [`catalog/packages/acma-register.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/acma-register.yaml)*

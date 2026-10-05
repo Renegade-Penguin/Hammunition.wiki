@@ -45,4 +45,4 @@ Unlicensed and dormant upstream -- carried with that stated, not hidden (Q-007, 
 
 Marco Cogoni IS0KYB, via GitHub issues -- historically responsive, though the repository has been quiet since 2022.
 
-*Source: [`catalog/packages/supersdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/supersdr.yaml)*
+*Source: [`catalog/packages/supersdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/supersdr.yaml)*

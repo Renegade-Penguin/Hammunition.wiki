@@ -36,4 +36,4 @@ bootloader identifier this catalog refuses to treat as a device — that is dfu-
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/stlink-tools.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/stlink-tools.yaml)*
+*Source: [`catalog/packages/stlink-tools.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/stlink-tools.yaml)*

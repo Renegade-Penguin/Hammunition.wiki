@@ -50,4 +50,4 @@ Under Wayland on Raspberry Pi the window renders without borders or decorations;
 
 WSJT-X groups.io list
 
-*Source: [`catalog/packages/wsjtx.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/wsjtx.yaml)*
+*Source: [`catalog/packages/wsjtx.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/wsjtx.yaml)*

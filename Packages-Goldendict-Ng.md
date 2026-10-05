@@ -37,4 +37,4 @@ It does not find dictd by itself: the DICT server has to be added once, by hand,
 
 The project's issue tracker on GitHub (https://github.com/xiaoyifang/goldendict-ng/issues).
 
-*Source: [`catalog/packages/goldendict-ng.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/goldendict-ng.yaml)*
+*Source: [`catalog/packages/goldendict-ng.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/goldendict-ng.yaml)*

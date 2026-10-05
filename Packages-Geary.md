@@ -37,4 +37,4 @@ Simple by design: no filters to speak of, which heavy Winlink traffic may outgro
 
 The GNOME project.
 
-*Source: [`catalog/packages/geary.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/geary.yaml)*
+*Source: [`catalog/packages/geary.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/geary.yaml)*

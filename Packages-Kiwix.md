@@ -37,4 +37,4 @@ It keeps its own library, so books installed by `kiwix-library` are opened once 
 
 The Kiwix project's issue tracker on GitHub (https://github.com/kiwix/kiwix-desktop/issues) and https://kiwix.org/.
 
-*Source: [`catalog/packages/kiwix.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/kiwix.yaml)*
+*Source: [`catalog/packages/kiwix.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/kiwix.yaml)*

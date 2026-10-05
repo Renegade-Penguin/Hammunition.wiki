@@ -38,4 +38,4 @@ Freshness decides both which file is fetched and how it is verified. `yearly` (t
 
 Geofabrik's download server FAQ (https://download.geofabrik.de/technical.html) for the files themselves; problems in the map data are fixed in OpenStreetMap (https://www.openstreetmap.org/fixthemap).
 
-*Source: [`catalog/packages/osm-regions.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/osm-regions.yaml)*
+*Source: [`catalog/packages/osm-regions.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/osm-regions.yaml)*

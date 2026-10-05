@@ -38,4 +38,4 @@ The borders are coarse, about 1 km at 1:10m, so a few places close to a national
 
 Natural Earth's issue tracker on GitHub (https://github.com/nvkelso/natural-earth-vector/issues) for problems in the data itself.
 
-*Source: [`catalog/packages/country-boundaries.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/country-boundaries.yaml)*
+*Source: [`catalog/packages/country-boundaries.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/country-boundaries.yaml)*

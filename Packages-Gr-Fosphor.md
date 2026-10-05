@@ -39,4 +39,4 @@ Unmeasured on any machine here, including the field laptop's Intel Iris Xe: no f
 
 Osmocom. The README names the documentation at https://osmocom.org/projects/sdr/wiki/Fosphor, the SDR section of the Osmocom discourse forum, the osmocom-sdr mailing list, and the issue tracker at https://osmocom.org/projects/sdr/issues.
 
-*Source: [`catalog/packages/gr-fosphor.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gr-fosphor.yaml)*
+*Source: [`catalog/packages/gr-fosphor.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gr-fosphor.yaml)*

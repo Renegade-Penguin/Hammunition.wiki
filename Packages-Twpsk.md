@@ -37,4 +37,4 @@ Motif, so no modern theming and no HiDPI scaling. As with psk31lx the upstream i
 
 Ted Williams, WA0EIR. See psk31lx: the author's site is unreachable and the distribution is the only route.
 
-*Source: [`catalog/packages/twpsk.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/twpsk.yaml)*
+*Source: [`catalog/packages/twpsk.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/twpsk.yaml)*

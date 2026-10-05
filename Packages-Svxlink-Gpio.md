@@ -38,4 +38,4 @@ Direct electrical connection between a computer's GPIO and a transmitter is the 
 
 Tobias Blomberg, SM0SVX -- part of the SvxLink project.
 
-*Source: [`catalog/packages/svxlink-gpio.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/svxlink-gpio.yaml)*
+*Source: [`catalog/packages/svxlink-gpio.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/svxlink-gpio.yaml)*

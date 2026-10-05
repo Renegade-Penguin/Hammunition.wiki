@@ -59,4 +59,4 @@ Unaffected by Linux 7.1's removal of the kernel AX.25 stack: it carries its own 
 
 BPQ32 support group at groups.io/g/BPQ32
 
-*Source: [`catalog/packages/linbpq.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/linbpq.yaml)*
+*Source: [`catalog/packages/linbpq.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/linbpq.yaml)*

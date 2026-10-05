@@ -38,4 +38,4 @@ Reproducing a commercial vendor's protocol means feature coverage lags the vendo
 
 The AetherSDR project. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/aethersdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/aethersdr.yaml)*
+*Source: [`catalog/packages/aethersdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/aethersdr.yaml)*

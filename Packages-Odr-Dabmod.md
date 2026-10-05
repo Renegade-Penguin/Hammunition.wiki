@@ -38,4 +38,4 @@ This is the component that emits. DAB Band III is allocated to broadcasting and 
 
 The Open Digital Radio project. Debian declares opendigitalradio.org as the Homepage and that host answered nothing on http or https when checked on 2026-08-28 -- the same finding as the `dablin` manifest -- so the repository is cited. It is live: head of the default branch is 1c1364c0e0d6, 2026-06-02, read from the branch rather than from GitHub's `updated_at` (D-032).
 
-*Source: [`catalog/packages/odr-dabmod.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/odr-dabmod.yaml)*
+*Source: [`catalog/packages/odr-dabmod.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/odr-dabmod.yaml)*

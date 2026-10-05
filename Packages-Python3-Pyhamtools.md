@@ -37,4 +37,4 @@ Country files age. DXCC entities are added, deleted and redefined, and a stale c
 
 Tobias Wellnitz, DH1TW. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/python3-pyhamtools.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/python3-pyhamtools.yaml)*
+*Source: [`catalog/packages/python3-pyhamtools.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/python3-pyhamtools.yaml)*

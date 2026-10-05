@@ -37,4 +37,4 @@ It is a feeder client: it publishes what your receiver hears, and your receiver'
 
 The adsb.fi project. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/mlat-client-adsbfi.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/mlat-client-adsbfi.yaml)*
+*Source: [`catalog/packages/mlat-client-adsbfi.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/mlat-client-adsbfi.yaml)*

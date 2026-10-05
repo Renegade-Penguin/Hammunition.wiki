@@ -52,4 +52,4 @@ Extensions come from Open VSX rather than Microsoft's marketplace, and a few Mic
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/codium.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/codium.yaml)*
+*Source: [`catalog/packages/codium.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/codium.yaml)*

@@ -44,4 +44,4 @@ CPU use scales with the number of channels and the sample rate; on a Pi this is 
 
 GitHub issues and the project wiki at https://github.com/rtl-airband/RTLSDR-Airband. Note that the older szpajder/ and charlie-foxtrot/ URLs redirect here; issues belong on this one.
 
-*Source: [`catalog/packages/rtlsdr-airband.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/rtlsdr-airband.yaml)*
+*Source: [`catalog/packages/rtlsdr-airband.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/rtlsdr-airband.yaml)*

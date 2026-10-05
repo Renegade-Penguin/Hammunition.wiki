@@ -33,4 +33,4 @@ pcscd and libnfc will fight over the same reader: whichever claims it first wins
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/pcsc-tools.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/pcsc-tools.yaml)*
+*Source: [`catalog/packages/pcsc-tools.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/pcsc-tools.yaml)*

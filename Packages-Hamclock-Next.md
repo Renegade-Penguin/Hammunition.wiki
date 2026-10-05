@@ -39,4 +39,4 @@ Widely reported in mid-2026 to have stopped working after the original author's 
 - probe: github release (`k4drw/hamclock-next`)
 - strategy: rebuild
 
-*Source: [`catalog/packages/hamclock-next.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/hamclock-next.yaml)*
+*Source: [`catalog/packages/hamclock-next.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/hamclock-next.yaml)*

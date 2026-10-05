@@ -39,4 +39,4 @@ A region is tens to hundreds of tiles. Measured on 2026-09-28: a contiguous US s
 
 The dataset's readme on the bucket (https://copernicus-dem-30m.s3.amazonaws.com/readme.html) and the Copernicus Space Data helpdesk.
 
-*Source: [`catalog/packages/dem-copernicus.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dem-copernicus.yaml)*
+*Source: [`catalog/packages/dem-copernicus.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dem-copernicus.yaml)*

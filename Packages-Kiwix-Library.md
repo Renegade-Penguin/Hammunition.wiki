@@ -38,4 +38,4 @@ Books are large: the ham Stack Exchange is 76 MB, WikiMed 163 MB to 2.2 GB by fl
 
 The Kiwix project (https://kiwix.org/) for the files; each book's own publisher for its content.
 
-*Source: [`catalog/packages/kiwix-library.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/kiwix-library.yaml)*
+*Source: [`catalog/packages/kiwix-library.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/kiwix-library.yaml)*

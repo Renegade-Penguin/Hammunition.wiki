@@ -37,4 +37,4 @@ One receiver hears one channel. Vessels alternate between the two, so a single-r
 
 SourceForge project page at the URL above.
 
-*Source: [`catalog/packages/gnuais.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gnuais.yaml)*
+*Source: [`catalog/packages/gnuais.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gnuais.yaml)*

@@ -37,4 +37,4 @@ Slanted or torn images almost always mean sample-rate error rather than propagat
 
 Johan Maes, ON4QZ. The project page carries documentation and the source.
 
-*Source: [`catalog/packages/qsstv.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qsstv.yaml)*
+*Source: [`catalog/packages/qsstv.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qsstv.yaml)*

@@ -37,4 +37,4 @@ Specialisation is the trade: it models parallel-element Yagis and nothing else, 
 
 Dr David Kirkby, G8WRB. The project page is the documentation route.
 
-*Source: [`catalog/packages/yagiuda.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/yagiuda.yaml)*
+*Source: [`catalog/packages/yagiuda.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/yagiuda.yaml)*

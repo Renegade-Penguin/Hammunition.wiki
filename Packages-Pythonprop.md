@@ -38,4 +38,4 @@ Map rendering pulls in cartopy, scipy and matplotlib -- a large dependency stack
 
 Jim Watson, HZ1JW / M0DNS -- same author as voacapl.
 
-*Source: [`catalog/packages/pythonprop.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/pythonprop.yaml)*
+*Source: [`catalog/packages/pythonprop.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/pythonprop.yaml)*

@@ -37,4 +37,4 @@ It does not detect the mode for you: baud rate, mark and space must be right or 
 
 Kamal Mostafa. Source and documentation at the URL above.
 
-*Source: [`catalog/packages/minimodem.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/minimodem.yaml)*
+*Source: [`catalog/packages/minimodem.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/minimodem.yaml)*

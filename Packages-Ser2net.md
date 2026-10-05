@@ -37,4 +37,4 @@ The serial device (use its /dev/serial/by-id/ path) and its baud rate from the r
 
 Corey Minyard. GitHub issues on the repository above; the manual pages ser2net(8) and ser2net.yaml(5) are the reference for the configuration.
 
-*Source: [`catalog/packages/ser2net.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ser2net.yaml)*
+*Source: [`catalog/packages/ser2net.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ser2net.yaml)*

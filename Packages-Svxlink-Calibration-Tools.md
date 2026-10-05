@@ -38,4 +38,4 @@ Getting levels right is iterative and takes longer than people expect, which is 
 
 Tobias Blomberg, SM0SVX -- part of the SvxLink project.
 
-*Source: [`catalog/packages/svxlink-calibration-tools.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/svxlink-calibration-tools.yaml)*
+*Source: [`catalog/packages/svxlink-calibration-tools.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/svxlink-calibration-tools.yaml)*

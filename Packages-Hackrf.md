@@ -33,4 +33,4 @@ Host tools and device firmware are version-locked; hackrf_info reports a mismatc
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/hackrf.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/hackrf.yaml)*
+*Source: [`catalog/packages/hackrf.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/hackrf.yaml)*

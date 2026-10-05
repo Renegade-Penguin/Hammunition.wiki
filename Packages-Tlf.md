@@ -41,4 +41,4 @@ The learning curve is the real cost: the key bindings are not discoverable and t
 
 GitHub issues at https://github.com/Tlf/tlf and a mailing list linked from the project page.
 
-*Source: [`catalog/packages/tlf.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/tlf.yaml)*
+*Source: [`catalog/packages/tlf.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/tlf.yaml)*

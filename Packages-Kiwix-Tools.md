@@ -37,4 +37,4 @@ kiwix-serve listens on every network address of the machine unless told otherwis
 
 The Kiwix project's issue tracker on GitHub (https://github.com/kiwix/kiwix-tools/issues) and https://kiwix.org/.
 
-*Source: [`catalog/packages/kiwix-tools.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/kiwix-tools.yaml)*
+*Source: [`catalog/packages/kiwix-tools.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/kiwix-tools.yaml)*

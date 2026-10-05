@@ -38,4 +38,4 @@ RDS needs a solid signal: a station you can hear through noise will produce part
 
 Bastian Bloessl. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/gr-rds.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gr-rds.yaml)*
+*Source: [`catalog/packages/gr-rds.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gr-rds.yaml)*

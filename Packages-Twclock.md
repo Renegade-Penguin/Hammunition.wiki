@@ -39,4 +39,4 @@ It is a Motif application and looks it -- the widget set predates GTK, so it wil
 
 There is no working upstream. Debian's package is the only support route, which is why the tracker is cited above rather than a project page.
 
-*Source: [`catalog/packages/twclock.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/twclock.yaml)*
+*Source: [`catalog/packages/twclock.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/twclock.yaml)*

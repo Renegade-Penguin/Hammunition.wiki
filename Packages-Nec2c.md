@@ -37,4 +37,4 @@ The same NEC2 modelling rules apply and nothing here enforces them -- a segmenta
 
 Neoklis Kyriazis, 5B4AZ. The site above carries the source and notes; there is no issue tracker.
 
-*Source: [`catalog/packages/nec2c.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/nec2c.yaml)*
+*Source: [`catalog/packages/nec2c.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/nec2c.yaml)*

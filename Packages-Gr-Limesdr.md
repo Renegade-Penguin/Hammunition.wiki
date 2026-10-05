@@ -38,4 +38,4 @@ The maintainer does not own this hardware, so nothing here is maintainer-verifie
 
 MyriadRF. Wiki and forum at the URL above.
 
-*Source: [`catalog/packages/gr-limesdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gr-limesdr.yaml)*
+*Source: [`catalog/packages/gr-limesdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gr-limesdr.yaml)*

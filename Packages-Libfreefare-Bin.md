@@ -33,4 +33,4 @@ DESFire's security actually works: without the keys there is very little to see,
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/libfreefare-bin.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/libfreefare-bin.yaml)*
+*Source: [`catalog/packages/libfreefare-bin.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/libfreefare-bin.yaml)*

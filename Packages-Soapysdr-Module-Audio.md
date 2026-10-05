@@ -37,4 +37,4 @@ Sound-card SDRs have no way to report their tuning frequency, so the software ca
 
 The Pothosware project.
 
-*Source: [`catalog/packages/soapysdr-module-audio.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-module-audio.yaml)*
+*Source: [`catalog/packages/soapysdr-module-audio.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-module-audio.yaml)*

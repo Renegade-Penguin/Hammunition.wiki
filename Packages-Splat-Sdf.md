@@ -39,4 +39,4 @@ SPLAT's converters by default replace every elevation below sea level with its n
 
 The file format and the converters are SPLAT!'s: its manual (`man splat`, the SPLAT DATA FILES section). For the elevation itself, see `dem-copernicus` and `dem-3dep`.
 
-*Source: [`catalog/packages/splat-sdf.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/splat-sdf.yaml)*
+*Source: [`catalog/packages/splat-sdf.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/splat-sdf.yaml)*

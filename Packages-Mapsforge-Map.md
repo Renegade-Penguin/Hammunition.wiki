@@ -39,4 +39,4 @@ Measured on one region, Delaware (22 MB download), on 2026-09-29: 3 min 38 s, 1.
 
 GitHub issues at https://github.com/mapsforge/mapsforge/issues; each phone app's own forum for how it reads and styles the map; problems in the map data are fixed in OpenStreetMap (https://www.openstreetmap.org/fixthemap).
 
-*Source: [`catalog/packages/mapsforge-map.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/mapsforge-map.yaml)*
+*Source: [`catalog/packages/mapsforge-map.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/mapsforge-map.yaml)*

@@ -37,4 +37,4 @@ It is specific to these models and will not usefully talk to anything else. The 
 
 Francois Marier, VA7GPL. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/tmd710-tncsetup.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/tmd710-tncsetup.yaml)*
+*Source: [`catalog/packages/tmd710-tncsetup.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/tmd710-tncsetup.yaml)*

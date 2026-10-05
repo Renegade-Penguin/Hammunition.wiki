@@ -50,4 +50,4 @@ Connecting over TCP means the security of the link is whatever the network provi
 
 John Wiseman, G8BPQ. The repository's own description says he uses GitHub for source distribution only, so the BPQ32 group on groups.io is where questions are actually answered. **No LICENSE file and no header** (checked at tag 0.81, 2026-08-29): carried under D-033, which weighs community adoption and the fact that this catalog fetches from the author's own repository rather than redistributing anything.
 
-*Source: [`catalog/packages/qttermtcp.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qttermtcp.yaml)*
+*Source: [`catalog/packages/qttermtcp.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qttermtcp.yaml)*

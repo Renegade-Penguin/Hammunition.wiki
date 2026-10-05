@@ -33,4 +33,4 @@ It transmits by default in some modes -- it will actively solicit responses rath
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/hcxdumptool.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/hcxdumptool.yaml)*
+*Source: [`catalog/packages/hcxdumptool.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/hcxdumptool.yaml)*

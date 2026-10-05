@@ -52,4 +52,4 @@ The web interface upstream links to (rhizomatica.github.io/mercury/app) is a pag
 
 Rhizomatica's HERMES team (Rafael Diniz, Pedro Messetti, Matheus Thibau), funded by ARDC. GitHub issues, the documentation at rhizomatica.github.io/mercury, and the hermes-general mailing list. GPL-3.0 LICENSE file and per-file headers read at tag v1.9.15 on 2026-09-30; the bundled FreeDV subset is LGPL-2.1.
 
-*Source: [`catalog/packages/mercury.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/mercury.yaml)*
+*Source: [`catalog/packages/mercury.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/mercury.yaml)*

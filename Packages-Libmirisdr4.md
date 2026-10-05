@@ -33,4 +33,4 @@ It does not implement everything SDRplay's own API does, and current RSP models 
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/libmirisdr4.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/libmirisdr4.yaml)*
+*Source: [`catalog/packages/libmirisdr4.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/libmirisdr4.yaml)*

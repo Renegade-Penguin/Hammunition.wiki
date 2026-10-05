@@ -37,4 +37,4 @@ The hardware was never produced in large numbers and the project's energy moved 
 
 The Osmocom project.
 
-*Source: [`catalog/packages/osmo-sdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/osmo-sdr.yaml)*
+*Source: [`catalog/packages/osmo-sdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/osmo-sdr.yaml)*

@@ -38,4 +38,4 @@ The first data unit (D-049). No reader in the catalog consumes it from this path
 
 The country-files.com site and its contact page; AD1C maintains the files and announces each release there.
 
-*Source: [`catalog/packages/country-files.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/country-files.yaml)*
+*Source: [`catalog/packages/country-files.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/country-files.yaml)*

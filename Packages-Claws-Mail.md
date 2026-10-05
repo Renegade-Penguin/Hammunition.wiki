@@ -37,4 +37,4 @@ The interface is dated by modern standards; that is also why it is fast.
 
 The Claws Mail project — mailing lists and a thorough manual.
 
-*Source: [`catalog/packages/claws-mail.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/claws-mail.yaml)*
+*Source: [`catalog/packages/claws-mail.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/claws-mail.yaml)*

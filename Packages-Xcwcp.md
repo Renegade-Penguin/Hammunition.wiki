@@ -37,4 +37,4 @@ Keyboard-as-paddle inherits the keyboard's own repeat and debounce behaviour, so
 
 The unixcw project on SourceForge.
 
-*Source: [`catalog/packages/xcwcp.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/xcwcp.yaml)*
+*Source: [`catalog/packages/xcwcp.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/xcwcp.yaml)*

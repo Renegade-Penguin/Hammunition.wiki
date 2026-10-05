@@ -37,4 +37,4 @@ Finding a signal without a waterfall is genuinely harder, and the usual approach
 
 Ted Williams, WA0EIR -- the same author as twclock and twpsk, and the same outcome: the Homepage Debian declares, wa0eir.bcts.info, does not resolve (checked 2026-08-28). Three packages in this catalog share that dead domain. The distribution is the only support route.
 
-*Source: [`catalog/packages/psk31lx.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/psk31lx.yaml)*
+*Source: [`catalog/packages/psk31lx.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/psk31lx.yaml)*

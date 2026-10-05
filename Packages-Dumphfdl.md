@@ -46,4 +46,4 @@ liquid-dsp is a hard requirement and the version matters — upstream needs 1.3.
 
 GitHub issues at https://github.com/szpajder/dumphfdl/issues.
 
-*Source: [`catalog/packages/dumphfdl.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dumphfdl.yaml)*
+*Source: [`catalog/packages/dumphfdl.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dumphfdl.yaml)*

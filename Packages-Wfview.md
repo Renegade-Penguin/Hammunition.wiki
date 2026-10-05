@@ -38,4 +38,4 @@ Radio support is per-model and newer radios need newer versions, which is why th
 
 The wfview project. Its forum and documentation are linked from the site, and the per-radio compatibility notes there answer most questions.
 
-*Source: [`catalog/packages/wfview.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/wfview.yaml)*
+*Source: [`catalog/packages/wfview.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/wfview.yaml)*

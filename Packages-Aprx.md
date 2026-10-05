@@ -41,4 +41,4 @@ Gating internet traffic to RF is the part that causes trouble: done carelessly i
 
 The maintained aprx line lives at the URL above; the original aprx.he.fi site is no longer the reference.
 
-*Source: [`catalog/packages/aprx.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/aprx.yaml)*
+*Source: [`catalog/packages/aprx.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/aprx.yaml)*

@@ -39,4 +39,4 @@ Measured on one Delaware sheet on 2026-09-29: 2.5 s to warp a 9.2 MB sheet to 6.
 
 The GDAL documentation (https://gdal.org/) for the tools; QMapShack's wiki (https://github.com/Maproom/qmapshack/wiki) for how it shows raster maps.
 
-*Source: [`catalog/packages/ustopo-qmapshack.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ustopo-qmapshack.yaml)*
+*Source: [`catalog/packages/ustopo-qmapshack.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ustopo-qmapshack.yaml)*

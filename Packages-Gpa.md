@@ -45,4 +45,4 @@ Debian dropped the package, so on Debian 13, Parrot and Kali it is built from th
 
 The gnupg-users list and dev.gnupg.org; GPA is maintained inside the GnuPG project.
 
-*Source: [`catalog/packages/gpa.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gpa.yaml)*
+*Source: [`catalog/packages/gpa.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gpa.yaml)*

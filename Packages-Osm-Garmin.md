@@ -39,4 +39,4 @@ Measured on one US-state-sized region on 2026-09-28: the split took 48 s, the bu
 
 The mkgmap-dev mailing list (https://www.mkgmap.org.uk/mailman/listinfo/mkgmap-dev); problems in the map data are fixed in OpenStreetMap (https://www.openstreetmap.org/fixthemap).
 
-*Source: [`catalog/packages/osm-garmin.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/osm-garmin.yaml)*
+*Source: [`catalog/packages/osm-garmin.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/osm-garmin.yaml)*

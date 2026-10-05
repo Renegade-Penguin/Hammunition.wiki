@@ -45,4 +45,4 @@ Installed as a venv under the shared prefix with PySide6 inside it -- about 400 
 
 GitHub issues and the documentation at aresvalley.com; the signal database itself is the community-maintained sigidwiki.
 
-*Source: [`catalog/packages/artemis.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/artemis.yaml)*
+*Source: [`catalog/packages/artemis.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/artemis.yaml)*

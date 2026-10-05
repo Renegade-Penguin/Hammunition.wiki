@@ -39,4 +39,4 @@ The contours are unlabelled lines at a fixed resolution: legible, not pretty. La
 
 The GDAL documentation (https://gdal.org/) for the tools; QMapShack's wiki (https://github.com/Maproom/qmapshack/wiki) for how it shows them.
 
-*Source: [`catalog/packages/dem-qmapshack.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dem-qmapshack.yaml)*
+*Source: [`catalog/packages/dem-qmapshack.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dem-qmapshack.yaml)*

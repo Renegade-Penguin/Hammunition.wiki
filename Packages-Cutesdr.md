@@ -37,4 +37,4 @@ Narrow hardware support is the main limit and it is by design. The project has n
 
 Moe Wheatley, AE4JY, via RFSPACE's applications page. There is no issue tracker.
 
-*Source: [`catalog/packages/cutesdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/cutesdr.yaml)*
+*Source: [`catalog/packages/cutesdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/cutesdr.yaml)*

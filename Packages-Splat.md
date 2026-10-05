@@ -37,4 +37,4 @@ Without SDF terrain files it will run and assume a flat earth, which produces pl
 
 John Magliacane, KD2BD. The project page carries the manual, which is unusually good and explains the model rather than just the flags.
 
-*Source: [`catalog/packages/splat.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/splat.yaml)*
+*Source: [`catalog/packages/splat.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/splat.yaml)*

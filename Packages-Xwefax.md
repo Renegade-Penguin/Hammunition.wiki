@@ -45,4 +45,4 @@ A slanted image means the sound card's sample rate is not what the software assu
 
 Neoklis Kyriazis, 5B4AZ -- the same author as nec2c and xdemorse. The project page carries the source and notes; there is no issue tracker.
 
-*Source: [`catalog/packages/xwefax.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/xwefax.yaml)*
+*Source: [`catalog/packages/xwefax.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/xwefax.yaml)*

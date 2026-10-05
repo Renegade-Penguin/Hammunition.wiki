@@ -33,4 +33,4 @@ Packaged and identical across all four targets at 1.3.3 (apt-cache policy on Deb
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/qflipper.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qflipper.yaml)*
+*Source: [`catalog/packages/qflipper.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qflipper.yaml)*

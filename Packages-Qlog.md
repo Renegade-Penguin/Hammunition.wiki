@@ -46,4 +46,4 @@ Parrot (from its backports, which its baseline already uses) and Kali package 0.
 
 Ladislav Foldyna, OK1MLG. GitHub issues and a wiki at the URL above; the wiki's per-service setup pages are the fastest route through the upload credentials.
 
-*Source: [`catalog/packages/qlog.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qlog.yaml)*
+*Source: [`catalog/packages/qlog.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qlog.yaml)*

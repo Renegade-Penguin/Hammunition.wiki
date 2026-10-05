@@ -37,4 +37,4 @@ It reads zone names, so a mistyped one is simply not found rather than silently 
 
 Debian's package declares no upstream Homepage -- this is a small utility maintained through the distribution rather than by a live project, so the package tracker is the honest pointer. Recorded rather than invented.
 
-*Source: [`catalog/packages/tzwatch.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/tzwatch.yaml)*
+*Source: [`catalog/packages/tzwatch.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/tzwatch.yaml)*

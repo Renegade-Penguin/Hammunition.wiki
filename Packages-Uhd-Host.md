@@ -33,4 +33,4 @@ The first-use image download surprises people, particularly on a field machine w
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/uhd-host.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/uhd-host.yaml)*
+*Source: [`catalog/packages/uhd-host.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/uhd-host.yaml)*

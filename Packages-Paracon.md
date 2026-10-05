@@ -43,4 +43,4 @@ Runs in a terminal and draws with urwid, so it wants a real terminal emulator, n
 
 GitHub issues on the repository; the README documents configuration and the AGWPE servers it is tested against.
 
-*Source: [`catalog/packages/paracon.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/paracon.yaml)*
+*Source: [`catalog/packages/paracon.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/paracon.yaml)*

@@ -39,4 +39,4 @@ An Electron application, so the .deb is large (~110 MB) and CPU/RAM use is brows
 
 The GridTracker project -- gitlab.com/gridtracker.org/gridtracker2 issues, and an active Discord linked from the project site.
 
-*Source: [`catalog/packages/gridtracker2.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gridtracker2.yaml)*
+*Source: [`catalog/packages/gridtracker2.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gridtracker2.yaml)*

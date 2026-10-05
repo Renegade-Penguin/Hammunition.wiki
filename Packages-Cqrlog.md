@@ -38,4 +38,4 @@ Installed with Recommends suppressed it will start and then fail to connect to a
 
 Petr Hlozek, OK2CQR. Issues on GitHub at https://github.com/ok2cqr/cqrlog and a users group linked from the site.
 
-*Source: [`catalog/packages/cqrlog.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/cqrlog.yaml)*
+*Source: [`catalog/packages/cqrlog.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/cqrlog.yaml)*

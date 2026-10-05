@@ -38,4 +38,4 @@ USB-to-serial adapters vary widely in how quickly they toggle a control line, an
 
 SourceForge project page and mailing list.
 
-*Source: [`catalog/packages/cwdaemon.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/cwdaemon.yaml)*
+*Source: [`catalog/packages/cwdaemon.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/cwdaemon.yaml)*

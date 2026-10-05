@@ -38,4 +38,4 @@ None known. They are map-creation filters, not routing profiles, and are deliber
 
 The project's GitHub issues.
 
-*Source: [`catalog/packages/brouter-mapcreator-profiles.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/brouter-mapcreator-profiles.yaml)*
+*Source: [`catalog/packages/brouter-mapcreator-profiles.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/brouter-mapcreator-profiles.yaml)*

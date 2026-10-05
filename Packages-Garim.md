@@ -41,4 +41,4 @@ Note the ardopcf caveat this catalog records: CM108 PTT keying in ardopcf is sus
 
 Robert Cunnings NW8L, via the ARDOP users group (ardop.groups.io) -- linked from the help page.
 
-*Source: [`catalog/packages/garim.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/garim.yaml)*
+*Source: [`catalog/packages/garim.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/garim.yaml)*

@@ -37,4 +37,4 @@ The version is a 2013 date and nothing has changed upstream since; Per Vices has
 
 Per Vices. The company is active and this product line is not, so support for the board itself is unlikely to be available.
 
-*Source: [`catalog/packages/langford-utils.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/langford-utils.yaml)*
+*Source: [`catalog/packages/langford-utils.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/langford-utils.yaml)*

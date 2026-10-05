@@ -37,4 +37,4 @@ Which SDR firmware is loaded determines what actually works, and a board running
 
 The Pothosware project.
 
-*Source: [`catalog/packages/soapysdr-module-redpitaya.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-module-redpitaya.yaml)*
+*Source: [`catalog/packages/soapysdr-module-redpitaya.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-module-redpitaya.yaml)*

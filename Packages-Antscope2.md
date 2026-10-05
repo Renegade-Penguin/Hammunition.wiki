@@ -38,4 +38,4 @@ x86_64 only -- the vendor ships no ARM build and AHRL's compile attempt on aarch
 
 RigExpert's own support channels; source at github.com/rigexpert/AntScope2.
 
-*Source: [`catalog/packages/antscope2.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/antscope2.yaml)*
+*Source: [`catalog/packages/antscope2.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/antscope2.yaml)*

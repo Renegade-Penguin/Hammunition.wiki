@@ -49,4 +49,4 @@ Its accuracy is the accuracy of the empirical formulas behind it, which are good
 
 Valery Kustarev. GitHub issues at the URL above; the wiki there documents which formula each calculation uses, which is worth reading before trusting a result at the edge of a geometry.
 
-*Source: [`catalog/packages/coil64.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/coil64.yaml)*
+*Source: [`catalog/packages/coil64.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/coil64.yaml)*

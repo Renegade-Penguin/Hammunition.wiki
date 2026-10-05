@@ -38,4 +38,4 @@ The check is the SHA-1 and size in CoMaps' own index at the pinned commit ("SHA-
 
 CoMaps' Codeberg issue tracker (https://codeberg.org/comaps/comaps/issues) for the maps and the app; OpenStreetMap itself for the data.
 
-*Source: [`catalog/packages/comaps-maps.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/comaps-maps.yaml)*
+*Source: [`catalog/packages/comaps-maps.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/comaps-maps.yaml)*

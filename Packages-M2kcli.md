@@ -37,4 +37,4 @@ It is a thin command-line layer over libm2k and assumes you know the instrument;
 
 Analog Devices. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/m2kcli.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/m2kcli.yaml)*
+*Source: [`catalog/packages/m2kcli.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/m2kcli.yaml)*

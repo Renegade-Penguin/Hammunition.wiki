@@ -38,4 +38,4 @@ The question pool built into a package version is the pool at the time it was pa
 
 Debian declares no upstream Homepage; the tracker is the honest pointer rather than an invented one.
 
-*Source: [`catalog/packages/hamexam.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/hamexam.yaml)*
+*Source: [`catalog/packages/hamexam.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/hamexam.yaml)*

@@ -58,4 +58,4 @@ Files its install rule leaves under the prefix, checked after the run and never 
 
 Issues on the repository above and hydrasdr.com. Licences, per the LICENSE.md files: libhydrasdr is MIT with two BSD-3-Clause files, the tools are GPL-2.0; see the licence note under known problems.
 
-*Source: [`catalog/packages/hydrasdr-host.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/hydrasdr-host.yaml)*
+*Source: [`catalog/packages/hydrasdr-host.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/hydrasdr-host.yaml)*

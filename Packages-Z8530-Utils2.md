@@ -41,4 +41,4 @@ Needs the kernel AX.25 stack and the `scc` driver, both of which Linux 7.1 remov
 
 No upstream Homepage is declared. Debian's package is the only route, and it is long stable rather than developed.
 
-*Source: [`catalog/packages/z8530-utils2.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/z8530-utils2.yaml)*
+*Source: [`catalog/packages/z8530-utils2.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/z8530-utils2.yaml)*

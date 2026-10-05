@@ -47,4 +47,4 @@ What was measured: built on Debian 13, Kali and Ubuntu 24.04, and `k5prog -h` pr
 
 The author's repository: issues at the URL above, and the README in the tree, which documents every option and the protocol. The UV-K5 community firmware projects document their own flashing steps. Licence: GPL-3.0-or-later.
 
-*Source: [`catalog/packages/k5prog.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/k5prog.yaml)*
+*Source: [`catalog/packages/k5prog.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/k5prog.yaml)*

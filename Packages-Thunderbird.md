@@ -37,4 +37,4 @@ Ubuntu has been migrating Thunderbird to snap; on our verified targets (Parrot, 
 
 MZLA/Thunderbird project — support.mozilla.org and an active community.
 
-*Source: [`catalog/packages/thunderbird.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/thunderbird.yaml)*
+*Source: [`catalog/packages/thunderbird.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/thunderbird.yaml)*

@@ -38,4 +38,4 @@ QMapShack has no offline address search: its search asks online services, and Ro
 
 The project's wiki (https://github.com/Maproom/qmapshack/wiki) and its GitHub issues.
 
-*Source: [`catalog/packages/qmapshack.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qmapshack.yaml)*
+*Source: [`catalog/packages/qmapshack.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qmapshack.yaml)*

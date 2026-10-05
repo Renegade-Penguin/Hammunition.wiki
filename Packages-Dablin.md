@@ -37,4 +37,4 @@ It does not tune. Running it with no input produces nothing and no explanation, 
 
 The Open Digital Radio project, which also produces the ODR transmit toolchain. Debian declares opendigitalradio.org as the Homepage; that host has a DNS record and answered nothing on either http or https when checked on 2026-08-28, so the repository is cited instead. It is live -- head of the default branch is 96ae480f7ff6, 2025-10-01, read from the branch rather than from GitHub's `updated_at` (D-032).
 
-*Source: [`catalog/packages/dablin.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dablin.yaml)*
+*Source: [`catalog/packages/dablin.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dablin.yaml)*

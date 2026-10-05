@@ -38,4 +38,4 @@ It exits 0 while logging SEVERE errors, so `osm-garmin` checks for the map it sh
 
 The mkgmap-dev mailing list (https://www.mkgmap.org.uk/mailman/listinfo/mkgmap-dev).
 
-*Source: [`catalog/packages/mkgmap.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/mkgmap.yaml)*
+*Source: [`catalog/packages/mkgmap.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/mkgmap.yaml)*

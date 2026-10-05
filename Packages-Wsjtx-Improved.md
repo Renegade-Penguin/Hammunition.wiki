@@ -43,4 +43,4 @@ Distributed as date-stamped SourceForge artifacts with no release feed, so updat
 - strategy: manual
 - SourceForge releases with date-stamped filenames; no release API. Check manually and re-pin the sha256.
 
-*Source: [`catalog/packages/wsjtx-improved.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/wsjtx-improved.yaml)*
+*Source: [`catalog/packages/wsjtx-improved.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/wsjtx-improved.yaml)*

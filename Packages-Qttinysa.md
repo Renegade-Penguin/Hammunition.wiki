@@ -37,4 +37,4 @@ AHRL unpacks this into /usr/local/src and runs it in place from a generated wrap
 
 Ian Jefferson, G4IXT. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/qttinysa.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qttinysa.yaml)*
+*Source: [`catalog/packages/qttinysa.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qttinysa.yaml)*

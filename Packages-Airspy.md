@@ -33,4 +33,4 @@ The R2, Mini and HF+ are different products with different libraries — this on
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/airspy.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/airspy.yaml)*
+*Source: [`catalog/packages/airspy.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/airspy.yaml)*

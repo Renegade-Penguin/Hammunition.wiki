@@ -47,4 +47,4 @@ What was measured: built on Debian 13 and Kali, and `radio_tool --help` printed 
 
 The author's repository: issues at the URL above, and its README's supported-radio table. For OpenRTX itself, openrtx.github.io and the OpenRTX project's own channels. Licence: GPL-3.0-or-later.
 
-*Source: [`catalog/packages/radio-tool.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/radio-tool.yaml)*
+*Source: [`catalog/packages/radio-tool.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/radio-tool.yaml)*

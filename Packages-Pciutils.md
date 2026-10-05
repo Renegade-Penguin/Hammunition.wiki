@@ -33,4 +33,4 @@ Device names come from a pci.ids database that ages; a very new card may show as
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/pciutils.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/pciutils.yaml)*
+*Source: [`catalog/packages/pciutils.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/pciutils.yaml)*

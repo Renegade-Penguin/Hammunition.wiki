@@ -38,4 +38,4 @@ GRIB files are large in proportion to the area and resolution requested, and the
 
 The OpenGribs project, which also runs the GRIB server the download function uses. Forum and documentation linked from the site.
 
-*Source: [`catalog/packages/xygrib.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/xygrib.yaml)*
+*Source: [`catalog/packages/xygrib.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/xygrib.yaml)*

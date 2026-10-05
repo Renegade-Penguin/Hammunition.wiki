@@ -37,4 +37,4 @@ Unaffected by Linux 7.1's removal of the kernel AX.25 stack when its AX.25 engin
 
 LA5NTA and contributors. GitHub issues and a wiki linked from the site; the wiki's connection-script examples are the fastest route to a working HF or packet setup.
 
-*Source: [`catalog/packages/pat.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/pat.yaml)*
+*Source: [`catalog/packages/pat.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/pat.yaml)*

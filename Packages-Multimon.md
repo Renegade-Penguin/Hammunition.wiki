@@ -37,4 +37,4 @@ Superseded in practice: `multimon-ng` is where development went and where new mo
 
 Thomas Sailer, HB9JNX, originally. No live upstream page is declared; multimon-ng at https://github.com/EliasOenal/multimon-ng is where the lineage continues.
 
-*Source: [`catalog/packages/multimon.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/multimon.yaml)*
+*Source: [`catalog/packages/multimon.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/multimon.yaml)*

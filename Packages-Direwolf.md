@@ -42,4 +42,4 @@ Unaffected by Linux 7.1's removal of the kernel AX.25 stack: it is the userspace
 
 John Langner, WB2OSZ. GitHub issues, and the user guide in the repository is unusually thorough -- it explains packet radio, not just the program.
 
-*Source: [`catalog/packages/direwolf.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/direwolf.yaml)*
+*Source: [`catalog/packages/direwolf.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/direwolf.yaml)*

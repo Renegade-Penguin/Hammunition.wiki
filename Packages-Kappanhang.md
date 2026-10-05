@@ -37,4 +37,4 @@ Audio over an unreliable link produces dropouts that look like propagation, whic
 
 Norbert Varga, HA2NON. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/kappanhang.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/kappanhang.yaml)*
+*Source: [`catalog/packages/kappanhang.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/kappanhang.yaml)*

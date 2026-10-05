@@ -40,4 +40,4 @@ Debian 13 and Parrot 7 ship 0.7.3-1.1, whose package forgot to depend on PySide6
 
 GitHub issues; an active project with many contributors.
 
-*Source: [`catalog/packages/nanovna-saver.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/nanovna-saver.yaml)*
+*Source: [`catalog/packages/nanovna-saver.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/nanovna-saver.yaml)*

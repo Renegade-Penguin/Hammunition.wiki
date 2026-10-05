@@ -38,4 +38,4 @@ Unmeasured here: no board has been flashed with it. The commonest failure is a c
 
 The SourceForge project page above: its tickets and its mailing list.
 
-*Source: [`catalog/packages/stm32flash.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/stm32flash.yaml)*
+*Source: [`catalog/packages/stm32flash.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/stm32flash.yaml)*

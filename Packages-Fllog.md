@@ -44,4 +44,4 @@ Not a general-purpose logger and not trying to be: no award tracking, no online-
 
 The W1HKJ suite. The linuxham group on groups.io is where questions are answered. Note that Debian's Homepage field for the packaged members of this suite points at w1hkj.com, which now redirects to an unrelated site -- .org is the project.
 
-*Source: [`catalog/packages/fllog.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/fllog.yaml)*
+*Source: [`catalog/packages/fllog.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/fllog.yaml)*

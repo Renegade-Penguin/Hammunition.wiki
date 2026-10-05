@@ -46,4 +46,4 @@ Needs Qt 6.5 or newer. Linux Mint 22.3 ships Qt 6.4.2, so that target installs t
 
 JS8Call groups.io list
 
-*Source: [`catalog/packages/js8call.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/js8call.yaml)*
+*Source: [`catalog/packages/js8call.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/js8call.yaml)*

@@ -33,4 +33,4 @@ The kernel's DVB-T driver claims the device first on many systems and must be bl
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/rtl-sdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/rtl-sdr.yaml)*
+*Source: [`catalog/packages/rtl-sdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/rtl-sdr.yaml)*

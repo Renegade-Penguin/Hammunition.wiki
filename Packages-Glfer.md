@@ -45,4 +45,4 @@ Dates from 2003 and requires three warning suppressions to compile on a modern t
 - strategy: manual
 - No upstream release since 0.4.2. Treat as finished software; check annually rather than expecting updates.
 
-*Source: [`catalog/packages/glfer.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/glfer.yaml)*
+*Source: [`catalog/packages/glfer.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/glfer.yaml)*

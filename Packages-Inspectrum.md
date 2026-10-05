@@ -33,4 +33,4 @@ Large captures are memory-hungry; a multi-gigabyte recording will struggle. It r
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/inspectrum.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/inspectrum.yaml)*
+*Source: [`catalog/packages/inspectrum.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/inspectrum.yaml)*

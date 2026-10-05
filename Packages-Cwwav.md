@@ -46,4 +46,4 @@ It needs a compiler flag to build at all on a current toolchain, which is record
 
 Oyvind A. Holm. GitHub issues at the URL above, on a dormant repository.
 
-*Source: [`catalog/packages/cwwav.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/cwwav.yaml)*
+*Source: [`catalog/packages/cwwav.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/cwwav.yaml)*

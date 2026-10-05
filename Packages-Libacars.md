@@ -46,4 +46,4 @@ zlib, libxml2 and jansson are each optional at build time and each silently disa
 
 GitHub issues at https://github.com/szpajder/libacars/issues. The same author maintains dumpvdl2 and dumphfdl, so a decoding question is usually best asked against the decoder rather than the library.
 
-*Source: [`catalog/packages/libacars.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/libacars.yaml)*
+*Source: [`catalog/packages/libacars.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/libacars.yaml)*

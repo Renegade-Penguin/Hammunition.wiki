@@ -38,4 +38,4 @@ Frozen in 2021: plants built since are missing and some retired ones remain. US 
 
 World Resources Institute's dataset page (https://datasets.wri.org/dataset/globalpowerplantdatabase); the database is no longer maintained, so corrections go to the national sources it was built from. Hammunition only converts the file.
 
-*Source: [`catalog/packages/wri-power-plants.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/wri-power-plants.yaml)*
+*Source: [`catalog/packages/wri-power-plants.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/wri-power-plants.yaml)*

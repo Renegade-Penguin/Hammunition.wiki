@@ -38,4 +38,4 @@ Out-of-tree modules are version-locked to the GNU Radio they were compiled again
 
 The GNU Radio project. Mailing list, matrix chat and extensive tutorials linked from the site; the guided tutorials are the right starting point and are better than most software's.
 
-*Source: [`catalog/packages/gnuradio.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gnuradio.yaml)*
+*Source: [`catalog/packages/gnuradio.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gnuradio.yaml)*

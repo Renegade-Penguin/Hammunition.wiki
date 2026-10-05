@@ -33,4 +33,4 @@ Distinct from the `airspy` package, which does not see this hardware. It is a re
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/airspyhf.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/airspyhf.yaml)*
+*Source: [`catalog/packages/airspyhf.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/airspyhf.yaml)*

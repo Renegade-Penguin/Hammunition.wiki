@@ -33,4 +33,4 @@ Version-matched to hcxdumptool: mixing a 6.x tool with a 7.x capture produces co
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/hcxtools.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/hcxtools.yaml)*
+*Source: [`catalog/packages/hcxtools.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/hcxtools.yaml)*

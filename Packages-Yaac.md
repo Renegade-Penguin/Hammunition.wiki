@@ -46,4 +46,4 @@ Unaffected by Linux 7.1's removal of the kernel AX.25 stack: it speaks KISS and 
 
 Andrew KA2DDO, the author; the yaac-users@groups.io list and an extensive built-in manual. `java -jar YAAC.jar -version` prints the build label to quote in a report.
 
-*Source: [`catalog/packages/yaac.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/yaac.yaml)*
+*Source: [`catalog/packages/yaac.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/yaac.yaml)*

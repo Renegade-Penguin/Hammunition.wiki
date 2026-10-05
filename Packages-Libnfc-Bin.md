@@ -33,4 +33,4 @@ It does not do low-frequency (125 kHz) at all, which is half of what people arri
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/libnfc-bin.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/libnfc-bin.yaml)*
+*Source: [`catalog/packages/libnfc-bin.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/libnfc-bin.yaml)*

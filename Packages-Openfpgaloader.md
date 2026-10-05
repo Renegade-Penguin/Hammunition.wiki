@@ -36,4 +36,4 @@ flashrom, which is why it is in the `programmer` class rather than carrying its 
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/openfpgaloader.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/openfpgaloader.yaml)*
+*Source: [`catalog/packages/openfpgaloader.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/openfpgaloader.yaml)*

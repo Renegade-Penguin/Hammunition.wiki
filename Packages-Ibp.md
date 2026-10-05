@@ -45,4 +45,4 @@ A wrong system clock produces confident nonsense with no indication that anythin
 
 Pieter-Tjerk de Boer, PA3FWM. GPL-2.0, read from the COPYING file in the tarball. The page above is the only contact route; there is no tracker. The sha256 is ours, computed from that download -- upstream publishes no checksum -- so it pins the bytes reviewed and built and implies no signature.
 
-*Source: [`catalog/packages/ibp.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ibp.yaml)*
+*Source: [`catalog/packages/ibp.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ibp.yaml)*

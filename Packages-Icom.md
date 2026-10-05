@@ -37,4 +37,4 @@ The version string is its release date and it is from 2012; the CI-V command set
 
 Debian declares no upstream Homepage for this package, so the tracker is the honest pointer rather than an invented project page.
 
-*Source: [`catalog/packages/icom.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/icom.yaml)*
+*Source: [`catalog/packages/icom.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/icom.yaml)*

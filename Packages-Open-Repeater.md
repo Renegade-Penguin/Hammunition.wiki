@@ -38,4 +38,4 @@ Coverage is thin and uneven (see above). Positions are what contributors entered
 
 Open Repeater's own site (https://www.openrepeater.org/), where a wrong or missing repeater is corrected; Hammunition only converts the file.
 
-*Source: [`catalog/packages/open-repeater.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/open-repeater.yaml)*
+*Source: [`catalog/packages/open-repeater.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/open-repeater.yaml)*

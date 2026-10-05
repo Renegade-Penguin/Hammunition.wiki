@@ -34,4 +34,4 @@ Not packaged for Debian 13 or Parrot, only for Kali. On a stable Debian base the
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/soapysdr-module-plutosdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-module-plutosdr.yaml)*
+*Source: [`catalog/packages/soapysdr-module-plutosdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-module-plutosdr.yaml)*

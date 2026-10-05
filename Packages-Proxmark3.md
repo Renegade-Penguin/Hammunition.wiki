@@ -42,4 +42,4 @@ Client and firmware are version-locked and a mismatch produces confusing behavio
 - probe: github tags (`RfidResearchGroup/proxmark3`)
 - strategy: rebuild
 
-*Source: [`catalog/packages/proxmark3.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/proxmark3.yaml)*
+*Source: [`catalog/packages/proxmark3.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/proxmark3.yaml)*

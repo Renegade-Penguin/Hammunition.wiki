@@ -33,4 +33,4 @@ Capturing to a terminal on a busy interface produces more output than anyone can
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/tcpdump.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/tcpdump.yaml)*
+*Source: [`catalog/packages/tcpdump.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/tcpdump.yaml)*

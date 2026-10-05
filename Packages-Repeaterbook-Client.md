@@ -40,4 +40,4 @@ A free RepeaterBook account and a token: log in, open https://www.repeaterbook.c
 
 GitHub issues on MicaelJarniac/repeaterbook for the client; https://repeaterbook.readthedocs.io is its documentation; RepeaterBook's own API page (https://www.repeaterbook.com/wiki/doku.php?id=api) for the service.
 
-*Source: [`catalog/packages/repeaterbook-client.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/repeaterbook-client.yaml)*
+*Source: [`catalog/packages/repeaterbook-client.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/repeaterbook-client.yaml)*

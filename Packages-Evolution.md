@@ -37,4 +37,4 @@ Heaviest of the four; pulls a slice of GNOME on non-GNOME desktops.
 
 The GNOME project.
 
-*Source: [`catalog/packages/evolution.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/evolution.yaml)*
+*Source: [`catalog/packages/evolution.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/evolution.yaml)*

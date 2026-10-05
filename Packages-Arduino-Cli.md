@@ -34,4 +34,4 @@ Not packaged for Debian 13 or Parrot — Kali only. Board support packages are f
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/arduino-cli.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/arduino-cli.yaml)*
+*Source: [`catalog/packages/arduino-cli.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/arduino-cli.yaml)*

@@ -39,4 +39,4 @@ Installed by name only (`hammunition install usfs-fstopo`), never by a profile: 
 
 The Forest Service's raster gateway (https://data.fs.usda.gov/geodata/rastergateway/) and the Geospatial Technology and Applications Center for the sheets themselves.
 
-*Source: [`catalog/packages/usfs-fstopo.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/usfs-fstopo.yaml)*
+*Source: [`catalog/packages/usfs-fstopo.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/usfs-fstopo.yaml)*

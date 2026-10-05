@@ -39,4 +39,4 @@ Retired: the signal source is gone. Kept in the catalog so that operators search
 - strategy: manual
 - Retired. No further updates expected or wanted.
 
-*Source: [`catalog/packages/noaa-apt.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/noaa-apt.yaml)*
+*Source: [`catalog/packages/noaa-apt.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/noaa-apt.yaml)*

@@ -39,4 +39,4 @@ Debian's Homepage field for this package points at w1hkj.com, which no longer se
 
 The W1HKJ suite -- linuxham on groups.io.
 
-*Source: [`catalog/packages/flmsg.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/flmsg.yaml)*
+*Source: [`catalog/packages/flmsg.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/flmsg.yaml)*

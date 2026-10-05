@@ -37,4 +37,4 @@ Not every UHD feature has a SoapySDR equivalent. Timed commands, precise multi-c
 
 The Pothosware project. GitHub issues and the wiki.
 
-*Source: [`catalog/packages/uhd-soapysdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/uhd-soapysdr.yaml)*
+*Source: [`catalog/packages/uhd-soapysdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/uhd-soapysdr.yaml)*

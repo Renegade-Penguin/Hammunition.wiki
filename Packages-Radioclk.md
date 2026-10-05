@@ -37,4 +37,4 @@ LF reception indoors is poor and switch-mode power supplies, LED lighting and co
 
 Jonathan Buzzard's page above is the reference. Long stable rather than actively developed.
 
-*Source: [`catalog/packages/radioclk.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/radioclk.yaml)*
+*Source: [`catalog/packages/radioclk.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/radioclk.yaml)*

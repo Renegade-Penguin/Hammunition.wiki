@@ -40,4 +40,4 @@ Counterfeit Prolific and FTDI cables are the dominant problem in this whole area
 
 The CHIRP project. Its own site carries per-model instructions, which are the answer to most "does it support my radio" questions.
 
-*Source: [`catalog/packages/chirp.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/chirp.yaml)*
+*Source: [`catalog/packages/chirp.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/chirp.yaml)*

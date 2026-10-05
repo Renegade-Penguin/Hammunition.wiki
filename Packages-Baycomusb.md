@@ -37,4 +37,4 @@ Long unmaintained: the version is 0.10 and Debian's revisions are all that have 
 
 Thomas Sailer, HB9JNX. No live upstream page is declared; the tracker is cited rather than a guess.
 
-*Source: [`catalog/packages/baycomusb.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/baycomusb.yaml)*
+*Source: [`catalog/packages/baycomusb.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/baycomusb.yaml)*

@@ -39,4 +39,4 @@ Measured on one region, Delaware (22 MB download), on 2026-09-29: 23 s, 0.47 GB 
 
 GitHub issues at https://github.com/mapsforge/mapsforge/issues; the POI writer's options are documented in the repository's docs directory.
 
-*Source: [`catalog/packages/mapsforge-poi.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/mapsforge-poi.yaml)*
+*Source: [`catalog/packages/mapsforge-poi.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/mapsforge-poi.yaml)*

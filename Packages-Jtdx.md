@@ -38,4 +38,4 @@ Development has been comparatively quiet against WSJT-X, wsjtx-improved and MSHV
 
 Debian packages the `jtdx-improved` fork, which is the actively packaged line; the original jtdx.tech project is separate.
 
-*Source: [`catalog/packages/jtdx.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/jtdx.yaml)*
+*Source: [`catalog/packages/jtdx.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/jtdx.yaml)*

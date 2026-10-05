@@ -46,4 +46,4 @@ Optional libraries are autodetected and their absence is silent: without libsndf
 
 GitHub issues at https://github.com/f00b4r0/acarsdec/issues. Note that the older TLeconte/acarsdec repository is archived and read-only; issues opened there will not be seen.
 
-*Source: [`catalog/packages/acarsdec.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/acarsdec.yaml)*
+*Source: [`catalog/packages/acarsdec.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/acarsdec.yaml)*

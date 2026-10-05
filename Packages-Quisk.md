@@ -38,4 +38,4 @@ The Python configuration is genuinely a barrier for a first-time user and there 
 
 James C. Ahlstrom, N2ADR. Both Debian and PyPI declare the project home as james.ahlstrom.name/quisk/, and this could NOT be checked: that host resolves to an IPv6 address only and the machine doing the checking has no IPv6 route (2026-08-28). Unreachable from here is not the same as gone, so the manifest points at the PyPI project instead, which is live, carries the same author, and was publishing 4.2.54 while Debian 13 shipped 4.2.32. Someone with IPv6 should confirm the project page and this entry can then cite it.
 
-*Source: [`catalog/packages/quisk.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/quisk.yaml)*
+*Source: [`catalog/packages/quisk.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/quisk.yaml)*

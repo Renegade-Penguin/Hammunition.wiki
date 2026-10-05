@@ -47,4 +47,4 @@ A desktop session and working audio. No radio: it generates every signal itself.
 
 Zach Metzinger's port, issues at the URL above; the port's last commit is 2022-05-23, so expect none. The program is Alex Shovkoplyas's (VE3NEA). Licence: the source files carry Mozilla Public License 2.0 headers; the port's tree has no LICENSE file and its Readme still says "freeware" from the 2006 original (read 2026-09-30). The Community Edition, which shares the code, ships MPL-2.0 as LICENSE.md. For contest-simulation questions the Community Edition's project (github.com/w7sst/MorseRunner) is where the Morse Runner community is.
 
-*Source: [`catalog/packages/morse-runner.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/morse-runner.yaml)*
+*Source: [`catalog/packages/morse-runner.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/morse-runner.yaml)*

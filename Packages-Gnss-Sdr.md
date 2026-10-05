@@ -37,4 +37,4 @@ Configuration is a long file with many interacting parameters, and a receiver th
 
 The GNSS-SDR project at CTTC. Documentation on the site is thorough and the mailing list is active.
 
-*Source: [`catalog/packages/gnss-sdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gnss-sdr.yaml)*
+*Source: [`catalog/packages/gnss-sdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gnss-sdr.yaml)*

@@ -33,4 +33,4 @@ Version differences change the configuration syntax between targets — Debian 1
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/tmux.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/tmux.yaml)*
+*Source: [`catalog/packages/tmux.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/tmux.yaml)*

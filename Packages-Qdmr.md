@@ -33,4 +33,4 @@ It ships two programs whose names collide with a different Debian package: `qdmr
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/qdmr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qdmr.yaml)*
+*Source: [`catalog/packages/qdmr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qdmr.yaml)*

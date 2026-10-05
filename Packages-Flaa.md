@@ -44,4 +44,4 @@ It speaks to RigExpert instruments and not to other analysers; a NanoVNA needs n
 
 The W1HKJ suite. The linuxham group on groups.io is where questions are answered. Note that Debian's Homepage field for the packaged members of this suite points at w1hkj.com, which now redirects to an unrelated site -- .org is the project.
 
-*Source: [`catalog/packages/flaa.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/flaa.yaml)*
+*Source: [`catalog/packages/flaa.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/flaa.yaml)*

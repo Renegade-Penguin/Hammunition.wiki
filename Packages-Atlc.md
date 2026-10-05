@@ -37,4 +37,4 @@ It is command-line only with no bundled drawing tool, so producing the input is 
 
 Debian's package declares no upstream Homepage and the original site is not cited by it, so the package tracker is the honest pointer rather than an invented one. The manual pages shipped with the package are the real documentation.
 
-*Source: [`catalog/packages/atlc.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/atlc.yaml)*
+*Source: [`catalog/packages/atlc.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/atlc.yaml)*

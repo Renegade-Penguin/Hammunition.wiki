@@ -47,4 +47,4 @@ GraphHopper's own server answers every web page with `Access-Control-Allow-Origi
 
 The project's GitHub issues and its forum, https://discuss.graphhopper.com/; the profiles and custom models are documented in the repository's docs/ directory.
 
-*Source: [`catalog/packages/graphhopper.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/graphhopper.yaml)*
+*Source: [`catalog/packages/graphhopper.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/graphhopper.yaml)*

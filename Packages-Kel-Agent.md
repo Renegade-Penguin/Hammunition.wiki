@@ -37,4 +37,4 @@ A local WebSocket server that a web page can talk to is a real attack surface: a
 
 K0SWE. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/kel-agent.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/kel-agent.yaml)*
+*Source: [`catalog/packages/kel-agent.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/kel-agent.yaml)*

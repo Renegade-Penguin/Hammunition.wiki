@@ -49,4 +49,4 @@ Upstream supports a short list of hotspots on purpose and asks for new hardware 
 
 GitHub issues for bugs, GitHub discussions for new hardware.
 
-*Source: [`catalog/packages/rayhunter.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/rayhunter.yaml)*
+*Source: [`catalog/packages/rayhunter.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/rayhunter.yaml)*

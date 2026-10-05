@@ -38,4 +38,4 @@ PAD shares the service's bit rate, so generous slideshow settings cost audio qua
 
 The Open Digital Radio project. Debian declares opendigitalradio.org as the Homepage and that host answered nothing on http or https when checked on 2026-08-28 -- the same finding as the `dablin` manifest -- so the repository is cited. It is live: head of the default branch is ad48e104e654, 2025-09-10, read from the branch rather than from GitHub's `updated_at` (D-032).
 
-*Source: [`catalog/packages/odr-padenc.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/odr-padenc.yaml)*
+*Source: [`catalog/packages/odr-padenc.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/odr-padenc.yaml)*

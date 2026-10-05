@@ -46,4 +46,4 @@ Binaries this produces:
 
 W3AXL's fork on GitHub, issues and pull requests there; it carries the original README and `doc/` from Cloud-RF. GPL-2.0, read from LICENSE.txt at the pinned commit. SPLAT!'s manual explains the terrain files and the ITM model behind it.
 
-*Source: [`catalog/packages/signal-server.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/signal-server.yaml)*
+*Source: [`catalog/packages/signal-server.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/signal-server.yaml)*

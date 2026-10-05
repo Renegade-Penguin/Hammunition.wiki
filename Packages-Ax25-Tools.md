@@ -42,4 +42,4 @@ Linux 7.1 removed the kernel AX.25 stack -- net/ax25, net/netrom, net/rose and e
 
 The linux-ax25 project wiki, which is also the best available documentation for the kernel stack itself.
 
-*Source: [`catalog/packages/ax25-tools.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ax25-tools.yaml)*
+*Source: [`catalog/packages/ax25-tools.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ax25-tools.yaml)*

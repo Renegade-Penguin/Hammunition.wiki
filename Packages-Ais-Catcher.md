@@ -39,4 +39,4 @@ Upstream's own installer downloads and executes a shell script. We do not use it
 - probe: github release (`jvde-github/AIS-catcher`)
 - strategy: rebuild
 
-*Source: [`catalog/packages/ais-catcher.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ais-catcher.yaml)*
+*Source: [`catalog/packages/ais-catcher.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ais-catcher.yaml)*

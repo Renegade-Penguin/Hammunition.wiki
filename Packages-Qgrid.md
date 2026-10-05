@@ -48,4 +48,4 @@ Great-circle paths are the right answer for a beam heading and not always the pa
 
 Johan Maes, ON4QZ -- the qsstv author. The project page is the only route; there is no tracker. The sha256 is ours, computed from that download, since upstream publishes no checksum.
 
-*Source: [`catalog/packages/qgrid.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qgrid.yaml)*
+*Source: [`catalog/packages/qgrid.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qgrid.yaml)*

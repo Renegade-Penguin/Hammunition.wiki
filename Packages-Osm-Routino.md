@@ -39,4 +39,4 @@ One region that fails to parse fails the whole database, and the step names the 
 
 The documentation at https://www.routino.org/documentation/.
 
-*Source: [`catalog/packages/osm-routino.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/osm-routino.yaml)*
+*Source: [`catalog/packages/osm-routino.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/osm-routino.yaml)*

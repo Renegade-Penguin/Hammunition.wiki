@@ -37,4 +37,4 @@ Upstream has not tagged a release since 2021 and publishes binaries only under a
 - probe: apt policy
 - strategy: rebuild
 
-*Source: [`catalog/packages/sdrpp.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/sdrpp.yaml)*
+*Source: [`catalog/packages/sdrpp.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/sdrpp.yaml)*

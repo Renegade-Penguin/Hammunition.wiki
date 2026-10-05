@@ -52,4 +52,4 @@ What was measured: built on Debian 13, Kali and Ubuntu 26.04 (Qt 6.8 and 6.10), 
 
 Doug McLain (AD8DP); issues at the URL above, though the README says no support is provided for any build. Licence: GPL-3.0-or-later by its source headers (the repository has no LICENSE file), with the bundled IMBE coder GPL-3.0-or-later, mbelib ISC and Codec2 LGPL-2.1. M17 reflectors and protocol: m17project.org.
 
-*Source: [`catalog/packages/droidstar.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/droidstar.yaml)*
+*Source: [`catalog/packages/droidstar.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/droidstar.yaml)*

@@ -37,4 +37,4 @@ The hardware was never widely produced and the software around it is maintained 
 
 The Pothosware project.
 
-*Source: [`catalog/packages/soapysdr-module-osmosdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-module-osmosdr.yaml)*
+*Source: [`catalog/packages/soapysdr-module-osmosdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-module-osmosdr.yaml)*

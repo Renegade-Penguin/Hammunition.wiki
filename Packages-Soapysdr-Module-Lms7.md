@@ -33,4 +33,4 @@ Built against LimeSuite 23.11, which every target still ships while upstream has
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/soapysdr-module-lms7.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-module-lms7.yaml)*
+*Source: [`catalog/packages/soapysdr-module-lms7.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-module-lms7.yaml)*

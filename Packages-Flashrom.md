@@ -36,4 +36,4 @@ does not start, and recovering it needs the same programmer you already have. Re
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/flashrom.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/flashrom.yaml)*
+*Source: [`catalog/packages/flashrom.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/flashrom.yaml)*

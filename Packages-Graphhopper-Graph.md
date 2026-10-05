@@ -39,4 +39,4 @@ Measured on Delaware, a public example state, by the routing spike on 2026-09-29
 
 The import is GraphHopper's own `import` command; issues about it go to GraphHopper's GitHub issues or its forum, https://discuss.graphhopper.com/.
 
-*Source: [`catalog/packages/graphhopper-graph.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/graphhopper-graph.yaml)*
+*Source: [`catalog/packages/graphhopper-graph.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/graphhopper-graph.yaml)*

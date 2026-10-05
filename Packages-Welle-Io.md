@@ -38,4 +38,4 @@ An empty scan usually means no DAB service in range rather than a fault, and the
 
 GitHub issues linked from the site.
 
-*Source: [`catalog/packages/welle-io.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/welle-io.yaml)*
+*Source: [`catalog/packages/welle-io.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/welle-io.yaml)*

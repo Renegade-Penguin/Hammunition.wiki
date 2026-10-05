@@ -40,4 +40,4 @@ Needs the kernel AX.25 stack, which Linux 7.1 removed (merge 64edfa65, 2026-04-2
 
 The linfbb project on SourceForge. Long-stable rather than actively developed.
 
-*Source: [`catalog/packages/fbb.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/fbb.yaml)*
+*Source: [`catalog/packages/fbb.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/fbb.yaml)*

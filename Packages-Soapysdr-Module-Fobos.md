@@ -46,4 +46,4 @@ Files its install rule leaves under the prefix, checked after the run and never 
 
 Issues on the repository above and rigexpert.com, who make the hardware. SoapySDR questions go to the SoapySDR project. Licence: LGPL-2.1.
 
-*Source: [`catalog/packages/soapysdr-module-fobos.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-module-fobos.yaml)*
+*Source: [`catalog/packages/soapysdr-module-fobos.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-module-fobos.yaml)*

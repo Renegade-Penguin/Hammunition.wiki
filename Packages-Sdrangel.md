@@ -40,4 +40,4 @@ The interface is dense enough to be genuinely hard to start with; the plugin mod
 
 Edouard Griffiths, F4EXB -- also the author of the dsdcc decoder this catalog carries. GitHub issues and a wiki linked from the site.
 
-*Source: [`catalog/packages/sdrangel.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/sdrangel.yaml)*
+*Source: [`catalog/packages/sdrangel.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/sdrangel.yaml)*

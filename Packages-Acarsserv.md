@@ -46,4 +46,4 @@ Binaries this produces:
 
 Thierry Leconte. The repository is archived, so issues are closed; GPL-2.0, read from LICENSE at the pinned commit.
 
-*Source: [`catalog/packages/acarsserv.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/acarsserv.yaml)*
+*Source: [`catalog/packages/acarsserv.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/acarsserv.yaml)*

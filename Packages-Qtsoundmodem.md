@@ -49,4 +49,4 @@ Unaffected by Linux 7.1's removal of the kernel AX.25 stack: it is a userspace m
 
 John Wiseman, G8BPQ. BPQ32 group on groups.io. **No LICENSE file and no header** (checked at tag 24.45, 2026-08-29); carried under D-033, fetched from the author's own repository and never mirrored.
 
-*Source: [`catalog/packages/qtsoundmodem.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qtsoundmodem.yaml)*
+*Source: [`catalog/packages/qtsoundmodem.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qtsoundmodem.yaml)*

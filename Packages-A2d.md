@@ -37,4 +37,4 @@ It is a bridge between two networks and inherits the failure modes of both: an A
 
 GitHub issues at the URL above.
 
-*Source: [`catalog/packages/a2d.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/a2d.yaml)*
+*Source: [`catalog/packages/a2d.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/a2d.yaml)*

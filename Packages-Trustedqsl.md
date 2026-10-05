@@ -37,4 +37,4 @@ ARRL raises the minimum TQSL version LoTW will accept, without much notice, and 
 
 ARRL runs LoTW itself; lotw-help@arrl.org is the support route for certificate and upload problems, which is most of them.
 
-*Source: [`catalog/packages/trustedqsl.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/trustedqsl.yaml)*
+*Source: [`catalog/packages/trustedqsl.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/trustedqsl.yaml)*

@@ -33,4 +33,4 @@ A device that appears in lsusb but has no /dev node is a udev or permissions pro
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/usbutils.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/usbutils.yaml)*
+*Source: [`catalog/packages/usbutils.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/usbutils.yaml)*

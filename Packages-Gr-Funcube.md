@@ -33,4 +33,4 @@ The shipped udev rule's hidraw stanzas carry `ATTRS{busnum}=="1"`, so the raw HI
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/gr-funcube.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gr-funcube.yaml)*
+*Source: [`catalog/packages/gr-funcube.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gr-funcube.yaml)*

@@ -37,4 +37,4 @@ The Koch mode's defaults start at 20 wpm character speed, which is correct and f
 
 Savannah project page at the URL above.
 
-*Source: [`catalog/packages/aldo.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/aldo.yaml)*
+*Source: [`catalog/packages/aldo.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/aldo.yaml)*

@@ -47,4 +47,4 @@ Three venvs each carry their own `rns` (about 20 MB, 20 MB and 27 MB for `rns`, 
 
 GitHub issues and discussions on markqvist/Reticulum, and the manual that ships with it (`rnsd --exampleconfig` prints the annotated configuration).
 
-*Source: [`catalog/packages/rns.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/rns.yaml)*
+*Source: [`catalog/packages/rns.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/rns.yaml)*

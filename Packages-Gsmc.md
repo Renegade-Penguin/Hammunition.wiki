@@ -49,4 +49,4 @@ GTK2, end of life, no port coming — see the toolkit register above. Its calcul
 
 GPL-3.0. GitHub issues at the URL above, on a repository that has not moved since 2016.
 
-*Source: [`catalog/packages/gsmc.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gsmc.yaml)*
+*Source: [`catalog/packages/gsmc.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gsmc.yaml)*

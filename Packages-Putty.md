@@ -37,4 +37,4 @@ Access to the serial device -- membership of the `dialout` group, which the work
 
 Simon Tatham's PuTTY project.
 
-*Source: [`catalog/packages/putty.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/putty.yaml)*
+*Source: [`catalog/packages/putty.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/putty.yaml)*

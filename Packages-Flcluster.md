@@ -44,4 +44,4 @@ Spots are what people typed: busted callsigns and frequencies a kHz out are rout
 
 The W1HKJ suite. The linuxham group on groups.io is where questions are answered. Note that Debian's Homepage field for the packaged members of this suite points at w1hkj.com, which now redirects to an unrelated site -- .org is the project.
 
-*Source: [`catalog/packages/flcluster.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/flcluster.yaml)*
+*Source: [`catalog/packages/flcluster.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/flcluster.yaml)*

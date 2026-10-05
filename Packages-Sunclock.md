@@ -37,4 +37,4 @@ It is an X11 application from the 1990s and looks like one: no theming, no HiDPI
 
 Effectively finished software. The GitHub mirror above is the Homepage Debian declares; there is no active development to file against.
 
-*Source: [`catalog/packages/sunclock.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/sunclock.yaml)*
+*Source: [`catalog/packages/sunclock.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/sunclock.yaml)*

@@ -34,4 +34,4 @@ This package is also the clearest illustration of why those identifiers stay out
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/dfu-util.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dfu-util.yaml)*
+*Source: [`catalog/packages/dfu-util.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dfu-util.yaml)*

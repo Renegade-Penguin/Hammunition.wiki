@@ -37,4 +37,4 @@ A layer over a layer: a fault can be in the application, in SoapySDR, in this mo
 
 The Pothosware project.
 
-*Source: [`catalog/packages/soapysdr-module-uhd.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-module-uhd.yaml)*
+*Source: [`catalog/packages/soapysdr-module-uhd.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-module-uhd.yaml)*

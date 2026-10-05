@@ -42,4 +42,4 @@ The `rns` unit's service running (`systemctl --user start hammunition-rnsd`, or 
 
 GitHub issues on markqvist/NomadNet.
 
-*Source: [`catalog/packages/nomadnet.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/nomadnet.yaml)*
+*Source: [`catalog/packages/nomadnet.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/nomadnet.yaml)*

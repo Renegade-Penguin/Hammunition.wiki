@@ -37,4 +37,4 @@ Because it installs into the user's home, a program installed with sudo lands in
 
 The Python Packaging Authority. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/pipx.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/pipx.yaml)*
+*Source: [`catalog/packages/pipx.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/pipx.yaml)*

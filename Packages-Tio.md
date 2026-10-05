@@ -33,4 +33,4 @@ ModemManager grabs new serial devices on many desktops and holds them for roughl
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/tio.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/tio.yaml)*
+*Source: [`catalog/packages/tio.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/tio.yaml)*

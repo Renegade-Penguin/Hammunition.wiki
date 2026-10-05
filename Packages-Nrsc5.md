@@ -46,4 +46,4 @@ What was measured: built on Debian 13 and Kali, and on both decoded upstream's o
 
 The project's repository: issues at the URL above, and the README's usage section, which lists every option and the keyboard controls for switching program while it plays. Licence: GPL-3.0-or-later.
 
-*Source: [`catalog/packages/nrsc5.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/nrsc5.yaml)*
+*Source: [`catalog/packages/nrsc5.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/nrsc5.yaml)*

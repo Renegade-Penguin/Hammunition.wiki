@@ -34,4 +34,4 @@ The project name is one character from qdmr's command-line program `dmrconf`, an
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/dmrconfig.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dmrconfig.yaml)*
+*Source: [`catalog/packages/dmrconfig.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dmrconfig.yaml)*

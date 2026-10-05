@@ -44,4 +44,4 @@ None known. The upstream tarball also carries QSO_Words_5000.txt, sample QSO tex
 
 The SourceForge project (KB1OIQ and K1IG).
 
-*Source: [`catalog/packages/wordsworth.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/wordsworth.yaml)*
+*Source: [`catalog/packages/wordsworth.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/wordsworth.yaml)*

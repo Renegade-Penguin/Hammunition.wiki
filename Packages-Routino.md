@@ -37,4 +37,4 @@ The foot profile does not read `sac_scale`, so it scores an alpine path as it sc
 
 The documentation at https://www.routino.org/documentation/ and the author's contact page on the same site.
 
-*Source: [`catalog/packages/routino.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/routino.yaml)*
+*Source: [`catalog/packages/routino.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/routino.yaml)*

@@ -37,4 +37,4 @@ Devices using this silicon vary a great deal in what else is on the board, and a
 
 Edouard Griffiths, F4EXB, maintains the fork Debian packages. GitHub issues.
 
-*Source: [`catalog/packages/miri-sdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/miri-sdr.yaml)*
+*Source: [`catalog/packages/miri-sdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/miri-sdr.yaml)*

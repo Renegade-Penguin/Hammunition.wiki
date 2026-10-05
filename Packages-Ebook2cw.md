@@ -37,4 +37,4 @@ The default 25 wpm is faster than most people expect. Set the effective speed wi
 
 Fabian Kurz, DJ1YFK. Contact details and a web version of the converter are on the project page.
 
-*Source: [`catalog/packages/ebook2cw.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ebook2cw.yaml)*
+*Source: [`catalog/packages/ebook2cw.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ebook2cw.yaml)*

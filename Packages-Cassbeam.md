@@ -37,4 +37,4 @@ It depends on `fftw2`, the 1998-era FFT library, which is the same dependency th
 
 The Radio Astronomy Techniques and Technologies group's repository. This comes from radio astronomy rather than amateur radio, which is worth knowing when reading its terminology.
 
-*Source: [`catalog/packages/cassbeam.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/cassbeam.yaml)*
+*Source: [`catalog/packages/cassbeam.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/cassbeam.yaml)*

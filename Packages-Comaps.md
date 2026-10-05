@@ -56,4 +56,4 @@ Files the build's own install rule leaves out, installed by the engine after it 
 
 The project's Codeberg issue tracker (https://codeberg.org/comaps/comaps/issues) and its community channels listed on comaps.app.
 
-*Source: [`catalog/packages/comaps.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/comaps.yaml)*
+*Source: [`catalog/packages/comaps.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/comaps.yaml)*

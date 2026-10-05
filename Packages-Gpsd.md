@@ -38,4 +38,4 @@ gpsd's udev rule does not merely name the device, it starts gpsd on it — `ENV{
 
 gpsd-users mailing list
 
-*Source: [`catalog/packages/gpsd.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gpsd.yaml)*
+*Source: [`catalog/packages/gpsd.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gpsd.yaml)*

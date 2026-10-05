@@ -47,4 +47,4 @@ QMapShack's own BRouter setup wizard downloads BRouter and its routing files fro
 
 The project's GitHub issues; the profile language is documented in profiles2/readme.txt and on https://brouter.de/brouter/.
 
-*Source: [`catalog/packages/brouter.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/brouter.yaml)*
+*Source: [`catalog/packages/brouter.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/brouter.yaml)*

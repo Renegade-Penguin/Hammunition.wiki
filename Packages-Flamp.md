@@ -38,4 +38,4 @@ A receiver that started late gets the blocks from then on and requests the rest;
 
 The W1HKJ suite, maintained by the fldigi developers. The linuxham group on groups.io is where the answers actually are.
 
-*Source: [`catalog/packages/flamp.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/flamp.yaml)*
+*Source: [`catalog/packages/flamp.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/flamp.yaml)*

@@ -47,4 +47,4 @@ Skywave ships the archived `vdlm2dec` instead of this, and its published `decode
 
 GitHub issues at https://github.com/szpajder/dumpvdl2/issues. Same author as libacars and dumphfdl.
 
-*Source: [`catalog/packages/dumpvdl2.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dumpvdl2.yaml)*
+*Source: [`catalog/packages/dumpvdl2.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dumpvdl2.yaml)*

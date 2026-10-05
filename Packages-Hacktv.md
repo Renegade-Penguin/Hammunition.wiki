@@ -39,4 +39,4 @@ This is a transmitter. It generates real signals in bands that are, in most coun
 
 Philip Heron. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/hacktv.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/hacktv.yaml)*
+*Source: [`catalog/packages/hacktv.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/hacktv.yaml)*

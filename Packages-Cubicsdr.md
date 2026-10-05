@@ -37,4 +37,4 @@ It is wxWidgets-based and scales poorly on HiDPI displays. Development upstream 
 
 Charles J. Cliffe, K6CJC. GitHub issues linked from the site.
 
-*Source: [`catalog/packages/cubicsdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/cubicsdr.yaml)*
+*Source: [`catalog/packages/cubicsdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/cubicsdr.yaml)*

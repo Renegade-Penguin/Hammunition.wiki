@@ -50,4 +50,4 @@ Ships a separate qmake project file per architecture and must run from its build
 - strategy: manual
 - Upstream posts numbered zips; re-pin by hand. Note the DOWNLOAD moved: the lz2hv.org/files/ URL this manifest carried returns 404 (checked 2026-08-28), and MSHV publishes its source on SourceForge. The recorded sha256 was already correct — the file fetched from SourceForge hashes to exactly the a20eb945… this manifest carries — so only the location was wrong, and the digest is what made that provable rather than a guess.
 
-*Source: [`catalog/packages/mshv.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/mshv.yaml)*
+*Source: [`catalog/packages/mshv.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/mshv.yaml)*

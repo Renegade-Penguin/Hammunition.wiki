@@ -44,4 +44,4 @@ Built for directed nets with a controller; it is not a contest log and not a gen
 
 The W1HKJ suite. The linuxham group on groups.io is where questions are answered. Note that Debian's Homepage field for the packaged members of this suite points at w1hkj.com, which now redirects to an unrelated site -- .org is the project.
 
-*Source: [`catalog/packages/flnet.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/flnet.yaml)*
+*Source: [`catalog/packages/flnet.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/flnet.yaml)*

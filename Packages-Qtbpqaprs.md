@@ -45,4 +45,4 @@ The build emits sprintf truncation warnings (upstream C in a Qt shell); they do 
 
 John Wiseman G8BPQ, via the BPQ32 groups.io list -- the same channel as linbpq itself.
 
-*Source: [`catalog/packages/qtbpqaprs.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qtbpqaprs.yaml)*
+*Source: [`catalog/packages/qtbpqaprs.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qtbpqaprs.yaml)*

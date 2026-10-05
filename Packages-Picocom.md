@@ -37,4 +37,4 @@ Escape sequences (Ctrl-A Ctrl-X to quit) take a moment to learn; the manpage is 
 
 The picocom project on GitHub.
 
-*Source: [`catalog/packages/picocom.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/picocom.yaml)*
+*Source: [`catalog/packages/picocom.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/picocom.yaml)*

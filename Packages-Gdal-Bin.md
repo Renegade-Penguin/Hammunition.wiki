@@ -37,4 +37,4 @@ None of its own; the tiles come from `dem-copernicus`.
 
 The documentation at https://gdal.org/ and the gdal-dev mailing list (https://lists.osgeo.org/mailman/listinfo/gdal-dev).
 
-*Source: [`catalog/packages/gdal-bin.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gdal-bin.yaml)*
+*Source: [`catalog/packages/gdal-bin.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gdal-bin.yaml)*

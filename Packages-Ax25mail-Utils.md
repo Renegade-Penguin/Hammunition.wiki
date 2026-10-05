@@ -39,4 +39,4 @@ Needs the kernel AX.25 stack, which Linux 7.1 removed (merge 64edfa65, 2026-04-2
 
 SourceForge project page at the URL above.
 
-*Source: [`catalog/packages/ax25mail-utils.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ax25mail-utils.yaml)*
+*Source: [`catalog/packages/ax25mail-utils.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ax25mail-utils.yaml)*

@@ -37,4 +37,4 @@ Its contents are decided by the Blend, not by us, and they change between releas
 
 The Debian Hamradio Blend team. This package is a Debian construct rather than upstream software.
 
-*Source: [`catalog/packages/electronics-radio-dev.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/electronics-radio-dev.yaml)*
+*Source: [`catalog/packages/electronics-radio-dev.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/electronics-radio-dev.yaml)*

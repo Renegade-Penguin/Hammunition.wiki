@@ -33,4 +33,4 @@ Debian 13, Parrot and Ubuntu 26.04 ship 0.2024.05 while Kali ships 0.2025.10 (ap
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/libbladerf2.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/libbladerf2.yaml)*
+*Source: [`catalog/packages/libbladerf2.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/libbladerf2.yaml)*

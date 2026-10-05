@@ -52,4 +52,4 @@ The repository package is purged before installing, because the source build ins
 
 linuxham groups.io list
 
-*Source: [`catalog/packages/fldigi.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/fldigi.yaml)*
+*Source: [`catalog/packages/fldigi.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/fldigi.yaml)*

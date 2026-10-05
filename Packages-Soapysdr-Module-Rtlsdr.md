@@ -33,4 +33,4 @@ A SoapySDR module and its underlying library are versioned together and a mismat
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/soapysdr-module-rtlsdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-module-rtlsdr.yaml)*
+*Source: [`catalog/packages/soapysdr-module-rtlsdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-module-rtlsdr.yaml)*

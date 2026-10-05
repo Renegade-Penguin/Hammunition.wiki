@@ -39,4 +39,4 @@ Its teaching model is the plain speed-up approach rather than Koch, so as a lear
 
 GitLab issues at the project above.
 
-*Source: [`catalog/packages/morse-classic.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/morse-classic.yaml)*
+*Source: [`catalog/packages/morse-classic.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/morse-classic.yaml)*

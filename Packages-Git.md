@@ -33,4 +33,4 @@ Configure user.name and user.email before your first commit or git will refuse t
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/git.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/git.yaml)*
+*Source: [`catalog/packages/git.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/git.yaml)*

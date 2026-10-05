@@ -38,4 +38,4 @@ Unmeasured with hardware here: the maintainer owns no PlutoSDR and no ADALM2000,
 
 Analog Devices. GitHub issues on the repository above, and the Analog Devices EngineerZone forums for the Pluto and the ADALM2000.
 
-*Source: [`catalog/packages/libiio-utils.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/libiio-utils.yaml)*
+*Source: [`catalog/packages/libiio-utils.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/libiio-utils.yaml)*

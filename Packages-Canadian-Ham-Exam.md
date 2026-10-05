@@ -37,4 +37,4 @@ The question bank is a snapshot at packaging time and Mint 22.3 carries 1.0.0 ag
 
 Launchpad project page at the URL above.
 
-*Source: [`catalog/packages/canadian-ham-exam.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/canadian-ham-exam.yaml)*
+*Source: [`catalog/packages/canadian-ham-exam.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/canadian-ham-exam.yaml)*

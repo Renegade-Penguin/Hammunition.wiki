@@ -47,4 +47,4 @@ What was measured: built on Debian 13, Ubuntu 24.04 and Kali, and started under 
 
 The project's repository: issues and discussions at the URL above, the user manual and the SCPI programming guide (PDFs in its Documentation directory), and the LibreVNA-support group on groups.io, which the README names for questions. Licence: GPL-3.0.
 
-*Source: [`catalog/packages/librevna.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/librevna.yaml)*
+*Source: [`catalog/packages/librevna.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/librevna.yaml)*

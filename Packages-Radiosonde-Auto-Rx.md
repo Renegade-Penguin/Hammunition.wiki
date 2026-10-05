@@ -46,4 +46,4 @@ station.cfg is hand-edited for now (its values go beyond the station file's call
 
 Project Horus (Mark VK5QI and contributors) -- an active GitHub and a thorough wiki; the #radiosonde channel on the amateur radio Discords.
 
-*Source: [`catalog/packages/radiosonde-auto-rx.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/radiosonde-auto-rx.yaml)*
+*Source: [`catalog/packages/radiosonde-auto-rx.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/radiosonde-auto-rx.yaml)*

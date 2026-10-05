@@ -37,4 +37,4 @@ Serial only, by design. Needs `dialout`.
 
 The CuteCom project on GitLab.
 
-*Source: [`catalog/packages/cutecom.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/cutecom.yaml)*
+*Source: [`catalog/packages/cutecom.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/cutecom.yaml)*

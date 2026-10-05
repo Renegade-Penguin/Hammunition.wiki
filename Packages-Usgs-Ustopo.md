@@ -39,4 +39,4 @@ Narrowing the bound removes the installed sheets that fall outside it on the nex
 
 USGS's US Topo pages (https://www.usgs.gov/programs/national-geospatial-program/us-topo-maps-america) and The National Map's help desk for the maps themselves.
 
-*Source: [`catalog/packages/usgs-ustopo.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/usgs-ustopo.yaml)*
+*Source: [`catalog/packages/usgs-ustopo.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/usgs-ustopo.yaml)*

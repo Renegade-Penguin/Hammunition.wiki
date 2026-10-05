@@ -44,4 +44,4 @@ Binaries this produces:
 
 The flmoxgen project on SourceForge. The sha256 is ours, computed from the SourceForge download, since upstream publishes no checksum.
 
-*Source: [`catalog/packages/fl-moxgen.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/fl-moxgen.yaml)*
+*Source: [`catalog/packages/fl-moxgen.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/fl-moxgen.yaml)*

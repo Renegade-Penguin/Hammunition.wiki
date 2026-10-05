@@ -36,4 +36,4 @@ generic FTDI bridges. `0403:6001` is one of only two identifiers `libhamlib4t64`
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/openocd.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/openocd.yaml)*
+*Source: [`catalog/packages/openocd.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/openocd.yaml)*

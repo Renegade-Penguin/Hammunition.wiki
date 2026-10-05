@@ -33,4 +33,4 @@ Fails outright against MIFARE Plus, DESFire and any card with no default key lef
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/mfoc.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/mfoc.yaml)*
+*Source: [`catalog/packages/mfoc.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/mfoc.yaml)*

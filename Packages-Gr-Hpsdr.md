@@ -38,4 +38,4 @@ Protocol 1 only. Newer boards using protocol 2 are not supported by this module 
 
 Tom McDermott, N5EG. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/gr-hpsdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gr-hpsdr.yaml)*
+*Source: [`catalog/packages/gr-hpsdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gr-hpsdr.yaml)*

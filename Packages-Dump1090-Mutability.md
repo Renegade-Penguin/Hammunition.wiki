@@ -40,4 +40,4 @@ The upstream snapshot is from 2018 and the fork is not developed; the Homepage D
 
 Effectively none upstream. The distribution package is the support route, and readsb is where the development went.
 
-*Source: [`catalog/packages/dump1090-mutability.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dump1090-mutability.yaml)*
+*Source: [`catalog/packages/dump1090-mutability.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dump1090-mutability.yaml)*

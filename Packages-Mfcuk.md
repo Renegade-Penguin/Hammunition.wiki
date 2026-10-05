@@ -33,4 +33,4 @@ Much slower and much less reliable than mfoc, and it does not work against every
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/mfcuk.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/mfcuk.yaml)*
+*Source: [`catalog/packages/mfcuk.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/mfcuk.yaml)*

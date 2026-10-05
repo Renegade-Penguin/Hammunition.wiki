@@ -41,4 +41,4 @@ It depends on GSM being on the air, and GSM has been switched off in a growing n
 
 GitHub issues, though the repository has been quiet since 2022. Kali's packaging is the more actively maintained artefact.
 
-*Source: [`catalog/packages/kalibrate-rtl.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/kalibrate-rtl.yaml)*
+*Source: [`catalog/packages/kalibrate-rtl.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/kalibrate-rtl.yaml)*

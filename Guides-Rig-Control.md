@@ -263,4 +263,4 @@ This project has not yet driven the service or any row of the program table
 against a real radio: the FT-991A and the UV-50PRO on the field laptop are the
 bench for that ([bench record](Reference-Bench-Verification-5430)), and
 until it has run the radio pages say `untested`. The design and its rulings are
-[D-073](https://github.com/ChiefGyk3D/Hammunition/blob/main/docs/DECISIONS.md).
+[D-073](https://github.com/Renegade-Penguin/Hammunition/blob/main/docs/DECISIONS.md).

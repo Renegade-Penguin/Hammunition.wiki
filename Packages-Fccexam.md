@@ -37,4 +37,4 @@ Frequently mistaken for the amateur exam tool; that is `hamexam`. The pool snaps
 
 Debian declares no upstream Homepage; the tracker is cited rather than a guess.
 
-*Source: [`catalog/packages/fccexam.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/fccexam.yaml)*
+*Source: [`catalog/packages/fccexam.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/fccexam.yaml)*

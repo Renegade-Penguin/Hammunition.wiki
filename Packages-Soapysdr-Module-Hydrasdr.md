@@ -50,4 +50,4 @@ Files its install rule leaves under the prefix, checked after the run and never 
 
 Issues on the repository above. SoapySDR questions go to the SoapySDR project. Licence: MIT.
 
-*Source: [`catalog/packages/soapysdr-module-hydrasdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-module-hydrasdr.yaml)*
+*Source: [`catalog/packages/soapysdr-module-hydrasdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-module-hydrasdr.yaml)*

@@ -39,4 +39,4 @@ Needs the kernel AX.25 stack, which Linux 7.1 removed (merge 64edfa65, 2026-04-2
 
 Alan Crosswell, N2YGK. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/aprsdigi.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/aprsdigi.yaml)*
+*Source: [`catalog/packages/aprsdigi.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/aprsdigi.yaml)*

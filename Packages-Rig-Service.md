@@ -38,4 +38,4 @@ Loopback is not per-user: any local account and any local process can connect to
 
 The Hamlib project's mailing list for rigctld and backend questions.
 
-*Source: [`catalog/packages/rig-service.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/rig-service.yaml)*
+*Source: [`catalog/packages/rig-service.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/rig-service.yaml)*

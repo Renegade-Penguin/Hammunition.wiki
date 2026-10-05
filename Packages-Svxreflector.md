@@ -37,4 +37,4 @@ It is infrastructure other people depend on: an unreliable reflector takes a who
 
 Tobias Blomberg, SM0SVX -- same project as svxlink-server.
 
-*Source: [`catalog/packages/svxreflector.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/svxreflector.yaml)*
+*Source: [`catalog/packages/svxreflector.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/svxreflector.yaml)*

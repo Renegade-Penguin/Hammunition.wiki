@@ -33,4 +33,4 @@ Its exit key sequence (Ctrl-A then X) surprises people, and it will happily star
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/minicom.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/minicom.yaml)*
+*Source: [`catalog/packages/minicom.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/minicom.yaml)*

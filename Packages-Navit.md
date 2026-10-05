@@ -38,4 +38,4 @@ The internal GUI is built for a touch screen: its menus are large tiles opened b
 
 The Navit wiki (https://wiki.navit-project.org/) and the project's GitHub issues (https://github.com/navit-gps/navit/issues).
 
-*Source: [`catalog/packages/navit.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/navit.yaml)*
+*Source: [`catalog/packages/navit.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/navit.yaml)*

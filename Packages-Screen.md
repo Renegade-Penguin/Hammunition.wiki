@@ -33,4 +33,4 @@ Version 5 changed defaults and key handling; Kali ships 5.x while Debian 13 and 
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/screen.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/screen.yaml)*
+*Source: [`catalog/packages/screen.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/screen.yaml)*

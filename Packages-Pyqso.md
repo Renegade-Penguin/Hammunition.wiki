@@ -37,4 +37,4 @@ It is a smaller project than the other logs here and its online-service integrat
 
 Christian Jacobs, M0UOS. GitHub issues at the URL above. Debian declares the Homepage as christianjacobs.uk/pyqso and that hostname has no DNS record at all (checked 2026-08-29), so the repository is cited instead. It is alive: head of `master` is 869c98f80d57, 2025-10-21, read from the branch rather than from GitHub's `updated_at` (D-032). GPL-3.0.
 
-*Source: [`catalog/packages/pyqso.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/pyqso.yaml)*
+*Source: [`catalog/packages/pyqso.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/pyqso.yaml)*

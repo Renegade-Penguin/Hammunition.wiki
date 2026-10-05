@@ -42,4 +42,4 @@ About 20 MB in its own venv. `lxmd` was run only against an interfaceless shared
 
 GitHub issues on markqvist/LXMF; `lxmd --exampleconfig` prints the annotated configuration.
 
-*Source: [`catalog/packages/lxmf.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/lxmf.yaml)*
+*Source: [`catalog/packages/lxmf.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/lxmf.yaml)*

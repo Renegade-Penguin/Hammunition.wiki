@@ -38,4 +38,4 @@ Unaffected by Linux 7.1's removal of the kernel AX.25 stack for its Serial KISS 
 
 The project is alive and its website is not. `xastir.org` and `www.xastir.org` have no DNS record at all (checked 2026-08-28) -- that is what Debian declares as the Homepage, and what the GitHub repository still declares too. The repository itself is active: head of `master` is 33a56e58d527, 2026-07-29, read from the branch rather than from GitHub's `updated_at` (D-032). Issues there are the working support route; the mailing lists the dead site linked could not be checked.
 
-*Source: [`catalog/packages/xastir.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/xastir.yaml)*
+*Source: [`catalog/packages/xastir.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/xastir.yaml)*

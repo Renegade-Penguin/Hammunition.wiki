@@ -37,4 +37,4 @@ The port forwarding is the single most common reason a connection appears to suc
 
 Tobias Blomberg, SM0SVX. EchoLink itself is run separately from the software and account problems go to EchoLink rather than here.
 
-*Source: [`catalog/packages/qtel.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qtel.yaml)*
+*Source: [`catalog/packages/qtel.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qtel.yaml)*

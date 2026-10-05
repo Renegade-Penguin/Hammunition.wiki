@@ -37,4 +37,4 @@ Network bandwidth bounds the sample rate, and exceeding it drops samples rather 
 
 The Pothosware project.
 
-*Source: [`catalog/packages/soapysdr-module-remote.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-module-remote.yaml)*
+*Source: [`catalog/packages/soapysdr-module-remote.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-module-remote.yaml)*

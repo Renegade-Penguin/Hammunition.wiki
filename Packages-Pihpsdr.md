@@ -48,4 +48,4 @@ What was measured: built on Debian 13, started under a virtual display with no r
 
 DL1YCF's repository: issues and discussions at the URL above, and the manual (a PDF of about 300 pages) attached to its releases. The Hermes Lite 2 community's mailing list and wiki cover piHPSDR with that radio. Licence: GPL-3.0-or-later.
 
-*Source: [`catalog/packages/pihpsdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/pihpsdr.yaml)*
+*Source: [`catalog/packages/pihpsdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/pihpsdr.yaml)*

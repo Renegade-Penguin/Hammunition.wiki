@@ -39,4 +39,4 @@ About ten times the size of Copernicus: a 3DEP tile is about 480 MB against Cope
 
 The 3D Elevation Program's pages (https://www.usgs.gov/3d-elevation-program) and The National Map's help desk for the data itself.
 
-*Source: [`catalog/packages/dem-3dep.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dem-3dep.yaml)*
+*Source: [`catalog/packages/dem-3dep.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dem-3dep.yaml)*

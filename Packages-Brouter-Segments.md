@@ -39,4 +39,4 @@ One region that fails fails the whole build, and the step names it and why; the 
 
 The map creator's steps are upstream's misc/scripts/mapcreation/process_pbf_planet.sh, run once over the merged regions; issues about it go to BRouter's GitHub issues.
 
-*Source: [`catalog/packages/brouter-segments.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/brouter-segments.yaml)*
+*Source: [`catalog/packages/brouter-segments.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/brouter-segments.yaml)*

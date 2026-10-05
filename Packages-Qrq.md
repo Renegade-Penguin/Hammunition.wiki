@@ -37,4 +37,4 @@ It plays a callsign exactly once — that is the point, and it is demoralising f
 
 Fabian Kurz, DJ1YFK.
 
-*Source: [`catalog/packages/qrq.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qrq.yaml)*
+*Source: [`catalog/packages/qrq.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qrq.yaml)*

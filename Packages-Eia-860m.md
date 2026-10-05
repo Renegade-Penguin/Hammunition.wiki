@@ -38,4 +38,4 @@ US only (`wri-power-plants` covers other countries). Plants under 1 MW are not i
 
 EIA's electricity data team, through the contact on https://www.eia.gov/electricity/data/eia860m/; Hammunition only converts the workbook.
 
-*Source: [`catalog/packages/eia-860m.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/eia-860m.yaml)*
+*Source: [`catalog/packages/eia-860m.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/eia-860m.yaml)*

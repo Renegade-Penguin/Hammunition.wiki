@@ -37,4 +37,4 @@ Spots are what people typed, not what is true: busted callsigns and frequencies 
 
 SourceForge project page at the URL above.
 
-*Source: [`catalog/packages/xdx.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/xdx.yaml)*
+*Source: [`catalog/packages/xdx.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/xdx.yaml)*

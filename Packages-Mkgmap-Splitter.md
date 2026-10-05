@@ -37,4 +37,4 @@ Debian's wrapper defaults to a 2000 MB Java heap; `osm-garmin` sets 4000 MB thro
 
 The mkgmap-dev mailing list (https://www.mkgmap.org.uk/mailman/listinfo/mkgmap-dev).
 
-*Source: [`catalog/packages/mkgmap-splitter.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/mkgmap-splitter.yaml)*
+*Source: [`catalog/packages/mkgmap-splitter.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/mkgmap-splitter.yaml)*

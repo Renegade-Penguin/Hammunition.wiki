@@ -38,4 +38,4 @@ Which devices are actually supported depends on which driver libraries were pres
 
 The Osmocom project.
 
-*Source: [`catalog/packages/gr-osmosdr.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gr-osmosdr.yaml)*
+*Source: [`catalog/packages/gr-osmosdr.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gr-osmosdr.yaml)*

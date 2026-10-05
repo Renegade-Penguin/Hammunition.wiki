@@ -39,4 +39,4 @@ The debconf question about non-root capture is asked once, at install, and answe
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/wireshark.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/wireshark.yaml)*
+*Source: [`catalog/packages/wireshark.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/wireshark.yaml)*

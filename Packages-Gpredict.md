@@ -43,4 +43,4 @@ Stale elements are the commonest cause of a pass that does not happen when predi
 
 Alexandru Csete, OZ9AEC -- also the author of gqrx. GitHub issues linked from the site.
 
-*Source: [`catalog/packages/gpredict.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gpredict.yaml)*
+*Source: [`catalog/packages/gpredict.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gpredict.yaml)*

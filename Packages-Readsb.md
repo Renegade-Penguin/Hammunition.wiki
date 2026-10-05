@@ -39,4 +39,4 @@ It wants exclusive use of the dongle; anything else holding the device means it 
 
 The adsb.fi fork is what Debian packages and what this cites. Several readsb forks exist with different feature sets, which is worth knowing when reading advice found online.
 
-*Source: [`catalog/packages/readsb.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/readsb.yaml)*
+*Source: [`catalog/packages/readsb.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/readsb.yaml)*

@@ -33,4 +33,4 @@ Host tools and device firmware are version-locked and a mismatch produces confus
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/ubertooth.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/ubertooth.yaml)*
+*Source: [`catalog/packages/ubertooth.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/ubertooth.yaml)*

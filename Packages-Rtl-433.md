@@ -33,4 +33,4 @@ Protocol coverage varies -- an unrecognised device produces nothing rather than 
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/rtl-433.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/rtl-433.yaml)*
+*Source: [`catalog/packages/rtl-433.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/rtl-433.yaml)*

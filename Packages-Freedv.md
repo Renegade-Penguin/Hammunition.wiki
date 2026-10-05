@@ -38,4 +38,4 @@ Below the threshold it does not degrade gracefully; it stops, completely, where 
 
 The FreeDV project, with David Rowe VK5DGR's Codec2 underneath. Mailing list and documentation linked from the site.
 
-*Source: [`catalog/packages/freedv.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/freedv.yaml)*
+*Source: [`catalog/packages/freedv.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/freedv.yaml)*

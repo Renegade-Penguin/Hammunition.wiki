@@ -37,4 +37,4 @@ The AMBE and AMBE+2 vocoders used by D-STAR, DMR and Fusion are patented and pro
 
 Edouard Griffiths, F4EXB -- the SDRangel author. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/dsdcc.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dsdcc.yaml)*
+*Source: [`catalog/packages/dsdcc.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dsdcc.yaml)*

@@ -33,4 +33,4 @@ It decodes whatever it is given and reports nothing when the input is wrong, so 
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/multimon-ng.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/multimon-ng.yaml)*
+*Source: [`catalog/packages/multimon-ng.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/multimon-ng.yaml)*

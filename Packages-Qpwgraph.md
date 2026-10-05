@@ -37,4 +37,4 @@ A connection made by hand in the graph is not a program's setting: a program tha
 
 Rui Nuno Capela (rncbc). Issues on the freedesktop GitLab project above; the user manual and the patchbay manual are in its docs/ directory.
 
-*Source: [`catalog/packages/qpwgraph.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/qpwgraph.yaml)*
+*Source: [`catalog/packages/qpwgraph.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/qpwgraph.yaml)*

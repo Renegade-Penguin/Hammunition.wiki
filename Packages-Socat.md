@@ -40,4 +40,4 @@ A listener with no `bind=` option listens on every interface; bind 127.0.0.1 for
 
 The documentation on the project site and the socat mailing list it lists.
 
-*Source: [`catalog/packages/socat.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/socat.yaml)*
+*Source: [`catalog/packages/socat.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/socat.yaml)*

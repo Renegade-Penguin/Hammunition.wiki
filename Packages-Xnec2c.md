@@ -37,4 +37,4 @@ NEC2 has real modelling rules -- segment lengths relative to wavelength and to w
 
 Now maintained by Eric Wheeler, KJ7LNW, after the original author Neoklis Kyriazis, 5B4AZ. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/xnec2c.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/xnec2c.yaml)*
+*Source: [`catalog/packages/xnec2c.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/xnec2c.yaml)*

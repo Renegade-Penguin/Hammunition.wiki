@@ -44,4 +44,4 @@ Upstream's README says development has slowed and that 0.18.x accumulated many c
 
 DJ2LS and contributors. GitHub issues at https://github.com/DJ2LS/FreeDATA and the wiki at wiki.freedata.app. GPL-3.0 LICENSE file read at tag v0.18.2 on 2026-09-30; the bundled libcodec2 is codec2's LGPL-2.1 library.
 
-*Source: [`catalog/packages/freedata.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/freedata.yaml)*
+*Source: [`catalog/packages/freedata.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/freedata.yaml)*

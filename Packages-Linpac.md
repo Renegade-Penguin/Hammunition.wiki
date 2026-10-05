@@ -38,4 +38,4 @@ Needs the kernel AX.25 stack, which Linux 7.1 removed (merge 64edfa65, 2026-04-2
 
 SourceForge project page at the URL above.
 
-*Source: [`catalog/packages/linpac.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/linpac.yaml)*
+*Source: [`catalog/packages/linpac.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/linpac.yaml)*

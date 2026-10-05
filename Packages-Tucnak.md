@@ -37,4 +37,4 @@ The package depends on `udev` and `passwd` beyond the usual libraries, which is 
 
 Ladislav Vaiz, OK1ZIA. The project page carries the documentation and contact details.
 
-*Source: [`catalog/packages/tucnak.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/tucnak.yaml)*
+*Source: [`catalog/packages/tucnak.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/tucnak.yaml)*

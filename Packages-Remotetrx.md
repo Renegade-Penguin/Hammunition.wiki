@@ -37,4 +37,4 @@ Latency and jitter on the link become audible delay in the repeater's response, 
 
 Tobias Blomberg, SM0SVX -- part of the SvxLink project.
 
-*Source: [`catalog/packages/remotetrx.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/remotetrx.yaml)*
+*Source: [`catalog/packages/remotetrx.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/remotetrx.yaml)*

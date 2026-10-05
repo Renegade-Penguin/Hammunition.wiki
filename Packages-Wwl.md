@@ -37,4 +37,4 @@ It computes the great-circle path, which is the right answer for a beam heading 
 
 Small, long-stable utility. Debian's package is the practical support route; there is no active upstream project page beyond the download directory above.
 
-*Source: [`catalog/packages/wwl.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/wwl.yaml)*
+*Source: [`catalog/packages/wwl.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/wwl.yaml)*

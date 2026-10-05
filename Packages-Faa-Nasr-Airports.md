@@ -38,4 +38,4 @@ US only. A region's box is a rectangle, so it holds sites across a state line. T
 
 The FAA's Aeronautical Information Services (https://www.faa.gov/air_traffic/flight_info/aeronav/), where a wrong entry is reported; Hammunition only converts the file.
 
-*Source: [`catalog/packages/faa-nasr-airports.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/faa-nasr-airports.yaml)*
+*Source: [`catalog/packages/faa-nasr-airports.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/faa-nasr-airports.yaml)*

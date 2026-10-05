@@ -39,8 +39,8 @@ paste, so nothing is left to guess:
 
 | Form | For |
 |---|---|
-| [`hardware-identifier.yml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/.github/ISSUE_TEMPLATE/hardware-identifier.yml) | Any device in `hardware-gaps.md`, or one we do not list at all |
-| [`lora-product-string.yml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/.github/ISSUE_TEMPLATE/lora-product-string.yml) | Meshtastic, MeshCore and RNode boards — see below, the ask is narrower than it looks |
+| [`hardware-identifier.yml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/.github/ISSUE_TEMPLATE/hardware-identifier.yml) | Any device in `hardware-gaps.md`, or one we do not list at all |
+| [`lora-product-string.yml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/.github/ISSUE_TEMPLATE/lora-product-string.yml) | Meshtastic, MeshCore and RNode boards — see below, the ask is narrower than it looks |
 
 ### The LoRa ask is specific, and deliberately not a blanket one
 

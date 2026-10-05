@@ -37,4 +37,4 @@ An empty `--find` with the device plugged in almost always means the matching mo
 
 The Pothosware project. GitHub issues and the wiki.
 
-*Source: [`catalog/packages/soapysdr-tools.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/soapysdr-tools.yaml)*
+*Source: [`catalog/packages/soapysdr-tools.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/soapysdr-tools.yaml)*

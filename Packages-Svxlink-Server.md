@@ -38,4 +38,4 @@ Squelch detection is where most installations struggle: level-based detection re
 
 Tobias Blomberg, SM0SVX. The site carries documentation and links to the mailing list, which is the practical route for configuration questions.
 
-*Source: [`catalog/packages/svxlink-server.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/svxlink-server.yaml)*
+*Source: [`catalog/packages/svxlink-server.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/svxlink-server.yaml)*

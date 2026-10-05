@@ -54,4 +54,4 @@ The trade-off, stated plainly in both directions. Microsoft's build is compiled 
 
 https://github.com/microsoft/vscode/issues
 
-*Source: [`catalog/packages/code.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/code.yaml)*
+*Source: [`catalog/packages/code.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/code.yaml)*

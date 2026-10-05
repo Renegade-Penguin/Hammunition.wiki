@@ -37,4 +37,4 @@ Shares the unixcw timing engine, so the same load-related stutter applies. The m
 
 The unixcw project on SourceForge.
 
-*Source: [`catalog/packages/cwcp.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/cwcp.yaml)*
+*Source: [`catalog/packages/cwcp.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/cwcp.yaml)*

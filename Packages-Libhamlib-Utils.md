@@ -37,4 +37,4 @@ The model number matters and the closest-looking one is often wrong; a mismatche
 
 The Hamlib project. The mailing list is where radio-specific backend questions are answered, and the developers do respond to good reports.
 
-*Source: [`catalog/packages/libhamlib-utils.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/libhamlib-utils.yaml)*
+*Source: [`catalog/packages/libhamlib-utils.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/libhamlib-utils.yaml)*

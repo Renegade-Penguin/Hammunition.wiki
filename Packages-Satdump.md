@@ -33,4 +33,4 @@ Upstream's published .deb does not install on either Debian 13 or Ubuntu 26.04 â
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/satdump.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/satdump.yaml)*
+*Source: [`catalog/packages/satdump.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/satdump.yaml)*

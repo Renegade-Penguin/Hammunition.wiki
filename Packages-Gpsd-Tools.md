@@ -34,4 +34,4 @@ gpsd running. This is a separate package from `gpsd-clients` on Debian, which is
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/gpsd-tools.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gpsd-tools.yaml)*
+*Source: [`catalog/packages/gpsd-tools.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gpsd-tools.yaml)*

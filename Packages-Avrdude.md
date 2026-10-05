@@ -37,4 +37,4 @@ Objective Development's shared V-USB pairs and not an identifier for any product
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/avrdude.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/avrdude.yaml)*
+*Source: [`catalog/packages/avrdude.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/avrdude.yaml)*

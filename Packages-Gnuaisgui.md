@@ -38,4 +38,4 @@ Map tiles come from a public tile server; heavy use is discourteous and may be r
 
 SourceForge project page -- same project as gnuais.
 
-*Source: [`catalog/packages/gnuaisgui.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gnuaisgui.yaml)*
+*Source: [`catalog/packages/gnuaisgui.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gnuaisgui.yaml)*

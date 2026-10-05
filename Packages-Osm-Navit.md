@@ -39,4 +39,4 @@ Conversion has been measured on three regions on the field laptop: a 6.1 GB coun
 
 The Navit wiki (https://wiki.navit-project.org/), which documents maptool, and the project's GitHub issues (https://github.com/navit-gps/navit/issues).
 
-*Source: [`catalog/packages/osm-navit.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/osm-navit.yaml)*
+*Source: [`catalog/packages/osm-navit.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/osm-navit.yaml)*

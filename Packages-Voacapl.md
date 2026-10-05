@@ -37,4 +37,4 @@ It is a Fortran program with a command-line and file-based interface designed in
 
 Jim Watson, HZ1JW / M0DNS, maintains the Linux port. The project page carries the documentation, which is worth reading before the first run.
 
-*Source: [`catalog/packages/voacapl.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/voacapl.yaml)*
+*Source: [`catalog/packages/voacapl.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/voacapl.yaml)*

@@ -33,4 +33,4 @@ Debian's `99-wispy.rules` names nine identifier pairs but not the Wi-Spy 950x (1
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/spectools.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/spectools.yaml)*
+*Source: [`catalog/packages/spectools.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/spectools.yaml)*

@@ -33,4 +33,4 @@ It will happily write an image intended for a different chip and leave the board
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/esptool.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/esptool.yaml)*
+*Source: [`catalog/packages/esptool.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/esptool.yaml)*

@@ -38,4 +38,4 @@ The output of this alone is a data stream, not a signal, and it is entirely lawf
 
 The Open Digital Radio project. Debian declares opendigitalradio.org as the Homepage and that host answered nothing on http or https when checked on 2026-08-28 -- the same finding as the `dablin` manifest -- so the repository is cited. It is live: head of the default branch is ce22f5bd3f1a, 2026-06-17, read from the branch rather than from GitHub's `updated_at` (D-032).
 
-*Source: [`catalog/packages/odr-dabmux.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/odr-dabmux.yaml)*
+*Source: [`catalog/packages/odr-dabmux.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/odr-dabmux.yaml)*

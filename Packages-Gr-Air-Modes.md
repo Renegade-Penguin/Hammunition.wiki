@@ -38,4 +38,4 @@ For simply collecting aircraft data, readsb or dump1090 are considerably more ef
 
 Nick Foster. GitHub issues at the URL above.
 
-*Source: [`catalog/packages/gr-air-modes.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gr-air-modes.yaml)*
+*Source: [`catalog/packages/gr-air-modes.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gr-air-modes.yaml)*

@@ -38,4 +38,4 @@ The ocean is Natural Earth's 1:10m polygon, about 1 km of accuracy: at street zo
 
 Each project's own tracker: tilemaker (https://github.com/systemed/tilemaker/issues), OSM Bright (https://github.com/openmaptiles/osm-bright-gl-style/issues), MapLibre GL JS (https://github.com/maplibre/maplibre-gl-js/issues), pmtiles (https://github.com/protomaps/PMTiles/issues), Natural Earth (https://github.com/nvkelso/natural-earth-vector/issues).
 
-*Source: [`catalog/packages/vector-map-kit.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/vector-map-kit.yaml)*
+*Source: [`catalog/packages/vector-map-kit.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/vector-map-kit.yaml)*

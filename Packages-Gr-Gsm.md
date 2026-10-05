@@ -34,4 +34,4 @@ Frequency accuracy matters more than for most SDR software; an uncorrected RTL-S
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/gr-gsm.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/gr-gsm.yaml)*
+*Source: [`catalog/packages/gr-gsm.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/gr-gsm.yaml)*

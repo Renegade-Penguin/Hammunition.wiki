@@ -33,4 +33,4 @@ Upstream has moved to LimeSuiteNG while every target still ships the classic 23.
 - probe: apt policy
 - strategy: apt_upgrade
 
-*Source: [`catalog/packages/limesuite.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/limesuite.yaml)*
+*Source: [`catalog/packages/limesuite.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/limesuite.yaml)*

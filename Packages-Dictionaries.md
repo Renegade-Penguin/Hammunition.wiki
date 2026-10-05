@@ -37,4 +37,4 @@ dictd listens on loopback because Debian's shipped configuration says so; if you
 
 The DICT development group (https://dict.org/); the Debian packages' bug trackers for packaging problems.
 
-*Source: [`catalog/packages/dictionaries.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/dictionaries.yaml)*
+*Source: [`catalog/packages/dictionaries.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/dictionaries.yaml)*

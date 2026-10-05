@@ -1,4 +1,4 @@
-> **This wiki is generated.** It mirrors `docs/` in the repository and is rebuilt on every push to `main`, so it cannot drift from the site. The canonical documentation is <https://chiefgyk3d.github.io/Hammunition/>. Do not edit a page here: the next push replaces it. Corrections go to `docs/` by pull request at <https://github.com/ChiefGyk3D/Hammunition>.
+> **This wiki is generated.** It mirrors `docs/` in the repository and is rebuilt on every push to `main`, so it cannot drift from the site. The canonical documentation is <https://renegade-penguin.github.io/Hammunition/>. Do not edit a page here: the next push replaces it. Corrections go to `docs/` by pull request at <https://github.com/Renegade-Penguin/Hammunition>.
 
 <!--
 SPDX-FileCopyrightText: Copyright (C) 2026 Renegade Penguin LLC
@@ -17,7 +17,7 @@ These pages are the manual. The standard they are written to: a licensed
 ham with moderate Linux experience gets from a fresh install to a working
 digital-modes station **without asking anyone a question or reading a forum
 thread**. A step that needs knowledge these pages do not give is a bug in
-them, and worth [an issue](https://github.com/ChiefGyk3D/Hammunition/issues).
+them, and worth [an issue](https://github.com/Renegade-Penguin/Hammunition/issues).
 
 ## Start here, in this order
 
@@ -48,7 +48,7 @@ are](Guides-Area-Of-Operations)**.
 The short form of step 1, for someone who has done this before:
 
 ```sh
-git clone https://github.com/ChiefGyk3D/Hammunition.git
+git clone https://github.com/Renegade-Penguin/Hammunition.git
 cd Hammunition
 ./bootstrap.sh
 hammunition install station --dry-run

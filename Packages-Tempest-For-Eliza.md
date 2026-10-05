@@ -37,4 +37,4 @@ Modern displays leak far less than the CRTs and analogue links this was written 
 
 Erik Thiele's original page above. This is a 2001 demonstration rather than a developed project.
 
-*Source: [`catalog/packages/tempest-for-eliza.yaml`](https://github.com/ChiefGyk3D/Hammunition/blob/main/catalog/packages/tempest-for-eliza.yaml)*
+*Source: [`catalog/packages/tempest-for-eliza.yaml`](https://github.com/Renegade-Penguin/Hammunition/blob/main/catalog/packages/tempest-for-eliza.yaml)*
