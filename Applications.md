@@ -3,7 +3,7 @@
 # Applications by activity
 
 Every application the catalog carries, laid out the way the desktop menu is: one
-chapter per activity, one section per thing a person looks for. **326
+chapter per activity, one section per thing a person looks for. **327
 applications.** A program with several tags is listed under each.
 
 Each entry links to its page, which says what it does and why you would want it,
@@ -13,7 +13,9 @@ in; **by name only** means no profile includes it, so
 `hammunition install NAME` is how you ask for it. *(retired)* marks a unit the
 catalog keeps for the record. The [package reference](Packages) lists
 the same applications by bare tag, and the [profiles](Profiles) say
-what each bundle is for.
+what each bundle is for. For the five activities with a hub page, GPS and
+time, APRS, Meshtastic, Reticulum and MeshCore, start from the
+[activity hubs](Activities).
 
 ## Operate the Station
 
@@ -316,6 +318,7 @@ Meshtastic, MeshCore and Reticulum: off-grid text over LoRa.
 
 - [gtk-meshtastic-client](Packages-Gtk-Meshtastic-Client) — Desktop GUI for Meshtastic nodes (in [`mesh`](Profiles-Mesh))
 - [lxmf](Packages-Lxmf) — LXMF, Reticulum's message layer, and lxmd, its store-and-forward propagation daemon (in [`mesh`](Profiles-Mesh))
+- [meshtasticd](Packages-Meshtasticd) — Meshtastic node daemon for Linux, driving a LoRa radio on this machine's SPI/GPIO or a USB CH341 module (in [`mesh`](Profiles-Mesh))
 - [nomadnet](Packages-Nomadnet) — Nomad Network, an encrypted messenger and page browser for the terminal, over Reticulum (in [`mesh`](Profiles-Mesh))
 - [python3-meshtastic](Packages-Python3-Meshtastic) — Meshtastic command-line client and Python API (in [`mesh`](Profiles-Mesh))
 - [rns](Packages-Rns) — Reticulum, encrypted networking over any medium, with its shared instance and the RNode flasher (in [`mesh`](Profiles-Mesh))

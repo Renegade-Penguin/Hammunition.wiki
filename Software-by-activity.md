@@ -303,6 +303,7 @@ Meshtastic, MeshCore and Reticulum: off-grid text over LoRa.
 
 - [gtk-meshtastic-client](Packages-Gtk-Meshtastic-Client) — Desktop GUI for Meshtastic nodes
 - [lxmf](Packages-Lxmf) — LXMF, Reticulum's message layer, and lxmd, its store-and-forward propagation daemon
+- [meshtasticd](Packages-Meshtasticd) — Meshtastic node daemon for Linux, driving a LoRa radio on this machine's SPI/GPIO or a USB CH341 module
 - [nomadnet](Packages-Nomadnet) — Nomad Network, an encrypted messenger and page browser for the terminal, over Reticulum
 - [python3-meshtastic](Packages-Python3-Meshtastic) — Meshtastic command-line client and Python API
 - [rns](Packages-Rns) — Reticulum, encrypted networking over any medium, with its shared instance and the RNode flasher
