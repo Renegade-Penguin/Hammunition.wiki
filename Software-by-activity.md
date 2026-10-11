@@ -660,12 +660,17 @@ Rayhunter, GSM analysis and dongle calibration against base stations.
 
 Proxmark3, libnfc, MIFARE key recovery and smartcard reader checks.
 
+- [fido2-tools](Packages-Fido2-Tools) — FIDO2 authenticator discovery and management tools
 - [libfreefare-bin](Packages-Libfreefare-Bin) — Tools for MIFARE DESFire, Ultralight and Classic over libnfc
 - [libnfc-bin](Packages-Libnfc-Bin) — Command-line tools for PN53x-based NFC readers
+- [libpam-u2f](Packages-Libpam-U2f) — U2F PAM module installed without enabling token login
 - [mfcuk](Packages-Mfcuk) — MIFARE Classic key recovery with no known key — the slow path
 - [mfoc](Packages-Mfoc) — Key recovery for MIFARE Classic cards with at least one known key
+- [opensc](Packages-Opensc) — Smartcard and PKCS#11 tools for hardware signing
 - [pcsc-tools](Packages-Pcsc-Tools) — Smartcard reader diagnostics — is the reader even working?
+- [pcscd](Packages-Pcscd) — PC/SC smartcard daemon for PIV readers
 - [proxmark3](Packages-Proxmark3) — Client and firmware tooling for the Proxmark3 RFID and NFC research device
+- [yubikey-manager](Packages-Yubikey-Manager) — YubiKey FIDO2 and PIV management utility
 
 ### Sub-GHz, ISM & Remotes
 

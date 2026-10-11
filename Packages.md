@@ -4,7 +4,7 @@
 
 Every piece of software in the catalog, one page each. Generated from `catalog/packages/` by `scripts/gen_package_reference.py` — it cannot drift from what the engine would actually install, because it is the same data.
 
-**327 packages** across **56 categories**. Categories are flat tags (**D-003**): they overlap freely and never nest, so most packages appear under more than one.
+**332 packages** across **56 categories**. Categories are flat tags (**D-003**): they overlap freely and never nest, so most packages appear under more than one.
 
 ## By category
 
@@ -473,16 +473,21 @@ Research tooling whose lawful use is jurisdiction-dependent; installed only thro
 - [hacktv](Packages-Hacktv) — Generates and transmits analogue television — a HackRF as a TV station
 - [tempest-for-eliza](Packages-Tempest-For-Eliza) — Makes a monitor radiate music on an AM radio — a TEMPEST demonstration
 
-### `rfid` — 6
+### `rfid` — 11
 
 Proxmark3, libnfc, MIFARE key recovery and smartcard reader checks.
 
+- [fido2-tools](Packages-Fido2-Tools) — FIDO2 authenticator discovery and management tools
 - [libfreefare-bin](Packages-Libfreefare-Bin) — Tools for MIFARE DESFire, Ultralight and Classic over libnfc
 - [libnfc-bin](Packages-Libnfc-Bin) — Command-line tools for PN53x-based NFC readers
+- [libpam-u2f](Packages-Libpam-U2f) — U2F PAM module installed without enabling token login
 - [mfcuk](Packages-Mfcuk) — MIFARE Classic key recovery with no known key — the slow path
 - [mfoc](Packages-Mfoc) — Key recovery for MIFARE Classic cards with at least one known key
+- [opensc](Packages-Opensc) — Smartcard and PKCS#11 tools for hardware signing
 - [pcsc-tools](Packages-Pcsc-Tools) — Smartcard reader diagnostics — is the reader even working?
+- [pcscd](Packages-Pcscd) — PC/SC smartcard daemon for PIV readers
 - [proxmark3](Packages-Proxmark3) — Client and firmware tooling for the Proxmark3 RFID and NFC research device
+- [yubikey-manager](Packages-Yubikey-Manager) — YubiKey FIDO2 and PIV management utility
 
 ### `rig-control` — 15
 
@@ -813,6 +818,7 @@ The machine the station runs on rather than the radio: editors, multiplexers, ve
 | [faa-nasr-airports](Packages-Faa-Nasr-Airports) | The FAA's airport, heliport and seaplane base list (NASR), for the infrastructure layers | data |
 | [fbb](Packages-Fbb) | The classic packet radio BBS and mailbox | apt |
 | [fccexam](Packages-Fccexam) | Practice tests for the US FCC commercial radio licence exams | apt |
+| [fido2-tools](Packages-Fido2-Tools) | FIDO2 authenticator discovery and management tools | apt |
 | [fl-moxgen](Packages-Fl-Moxgen) | Designs Moxon rectangle antennas and prints them to scale | source |
 | [flaa](Packages-Flaa) | Drives a RigExpert antenna analyser from the desktop | source |
 | [flamp](Packages-Flamp) | Sends files over radio in numbered blocks that can be filled in later | apt |
@@ -896,6 +902,7 @@ The machine the station runs on rather than the radio: editors, multiplexers, ve
 | [libiio-utils](Packages-Libiio-Utils) | Command-line tools that find and talk to IIO devices such as the PlutoSDR and ADALM2000 | apt |
 | [libmirisdr4](Packages-Libmirisdr4) | Open driver for Mirics-based receivers, including SDRplay RSP hardware | apt |
 | [libnfc-bin](Packages-Libnfc-Bin) | Command-line tools for PN53x-based NFC readers | apt |
+| [libpam-u2f](Packages-Libpam-U2f) | U2F PAM module installed without enabling token login | apt |
 | [librevna](Packages-Librevna) | The PC program for the LibreVNA, an open-hardware 6 GHz vector network analyser | git |
 | [limesuite](Packages-Limesuite) | Host tools and library for LimeSDR hardware | apt |
 | [linbpq](Packages-Linbpq) | BPQ32 packet-radio node, BBS and Winlink gateway | git |
@@ -937,6 +944,7 @@ The machine the station runs on rather than the radio: editors, multiplexers, ve
 | [openfpgaloader](Packages-Openfpgaloader) | Universal bitstream loader for FPGAs, over JTAG and SPI | apt |
 | [openhamclock](Packages-Openhamclock) | Community continuation of HamClock as a browser dashboard — grey line, propagation, spots, satellites | node |
 | [openocd](Packages-Openocd) | On-chip debugging and in-system programming over JTAG and SWD | apt |
+| [opensc](Packages-Opensc) | Smartcard and PKCS#11 tools for hardware signing | apt |
 | [osm-garmin](Packages-Osm-Garmin) | Garmin maps of your OpenStreetMap regions, with trails, for QMapShack | derived |
 | [osm-navit](Packages-Osm-Navit) | Navit's binary maps, converted from your OpenStreetMap regions, and its configuration | derived |
 | [osm-pmtiles](Packages-Osm-Pmtiles) | Vector-tile maps of your OpenStreetMap regions, for the offline browser map | derived |
@@ -947,6 +955,7 @@ The machine the station runs on rather than the radio: editors, multiplexers, ve
 | [pat](Packages-Pat) | Winlink client — radio email that works when the internet does not | apt |
 | [pciutils](Packages-Pciutils) | lspci — for the SDRs and capture cards that are not on USB | apt |
 | [pcsc-tools](Packages-Pcsc-Tools) | Smartcard reader diagnostics — is the reader even working? | apt |
+| [pcscd](Packages-Pcscd) | PC/SC smartcard daemon for PIV readers | apt |
 | [picocom](Packages-Picocom) | The minimal terminal-native serial console | apt |
 | [pihpsdr](Packages-Pihpsdr) | Operator program for OpenHPSDR transceivers -- ANAN, Hermes Lite 2 and their kin | git |
 | [pipx](Packages-Pipx) | Installs Python applications in their own environments, on the PATH | apt |
@@ -1064,4 +1073,5 @@ The machine the station runs on rather than the radio: editors, multiplexers, ve
 | [xygrib](Packages-Xygrib) | Views GRIB weather files — wind, pressure, waves, on a map | apt |
 | [yaac](Packages-Yaac) | Yet Another APRS Client — the deep, portable Java one | binary |
 | [yagiuda](Packages-Yagiuda) | Analyse and optimise Yagi-Uda arrays without writing a NEC model | apt |
+| [yubikey-manager](Packages-Yubikey-Manager) | YubiKey FIDO2 and PIV management utility | apt |
 | [z8530-utils2](Packages-Z8530-Utils2) | Configures Z8530-based HDLC cards for high-speed packet | apt |

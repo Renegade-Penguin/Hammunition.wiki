@@ -32,6 +32,7 @@
   - [rf-security](Profiles-Rf-Security)
   - [rfid](Profiles-Rfid)
   - [rf-research](Profiles-Rf-Research)
+  - [security-keys](Profiles-Security-Keys)
 - [Guides](Guides)
   - **Operating**
     - [Rig control (CAT)](Guides-Rig-Control)
@@ -126,6 +127,7 @@
   - **The engine**
     - [Command line](Reference-Cli)
     - [JSON interface](Reference-Json-Interface)
+    - [Bunker catalogue](Reference-Bunker-Catalogue)
     - [Console coverage](Reference-Console-Coverage)
     - [Manifest schema](Reference-Schema)
     - [Run logs](Reference-Run-Logs)

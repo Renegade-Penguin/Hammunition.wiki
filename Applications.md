@@ -3,7 +3,7 @@
 # Applications by activity
 
 Every application the catalog carries, laid out the way the desktop menu is: one
-chapter per activity, one section per thing a person looks for. **327
+chapter per activity, one section per thing a person looks for. **332
 applications.** A program with several tags is listed under each.
 
 Each entry links to its page, which says what it does and why you would want it,
@@ -675,12 +675,17 @@ Rayhunter, GSM analysis and dongle calibration against base stations.
 
 Proxmark3, libnfc, MIFARE key recovery and smartcard reader checks.
 
+- [fido2-tools](Packages-Fido2-Tools) — FIDO2 authenticator discovery and management tools (in [`security-keys`](Profiles-Security-Keys))
 - [libfreefare-bin](Packages-Libfreefare-Bin) — Tools for MIFARE DESFire, Ultralight and Classic over libnfc (in [`rfid`](Profiles-Rfid))
 - [libnfc-bin](Packages-Libnfc-Bin) — Command-line tools for PN53x-based NFC readers (in [`rfid`](Profiles-Rfid))
+- [libpam-u2f](Packages-Libpam-U2f) — U2F PAM module installed without enabling token login (in [`security-keys`](Profiles-Security-Keys))
 - [mfcuk](Packages-Mfcuk) — MIFARE Classic key recovery with no known key — the slow path (in [`rfid`](Profiles-Rfid))
 - [mfoc](Packages-Mfoc) — Key recovery for MIFARE Classic cards with at least one known key (in [`rfid`](Profiles-Rfid))
+- [opensc](Packages-Opensc) — Smartcard and PKCS#11 tools for hardware signing (in [`security-keys`](Profiles-Security-Keys))
 - [pcsc-tools](Packages-Pcsc-Tools) — Smartcard reader diagnostics — is the reader even working? (in [`rfid`](Profiles-Rfid))
+- [pcscd](Packages-Pcscd) — PC/SC smartcard daemon for PIV readers (in [`security-keys`](Profiles-Security-Keys))
 - [proxmark3](Packages-Proxmark3) — Client and firmware tooling for the Proxmark3 RFID and NFC research device (in [`rfid`](Profiles-Rfid))
+- [yubikey-manager](Packages-Yubikey-Manager) — YubiKey FIDO2 and PIV management utility (in [`security-keys`](Profiles-Security-Keys))
 
 ### Sub-GHz, ISM & Remotes
 
