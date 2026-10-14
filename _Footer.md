@@ -1,1 +1,1 @@
-Generated from `docs/` at commit [`22b2cebe9a26`](https://github.com/Renegade-Penguin/Hammunition/commit/22b2cebe9a26a1c6f319abc64123ced34e80702e). Canonical site: <https://renegade-penguin.github.io/Hammunition/>. Edit `docs/` by pull request, not this wiki.
+Generated from `docs/` at commit [`bf33052e1a53`](https://github.com/Renegade-Penguin/Hammunition/commit/bf33052e1a53567d51879584c5cbf9c3bb5ce62b). Canonical site: <https://renegade-penguin.github.io/Hammunition/>. Edit `docs/` by pull request, not this wiki.
